@@ -104,6 +104,8 @@
           </tbody>
         </table>
       </div>
+      <div class="callout" data-lang="en">These two presets align directly with standard backup quality settings in Google Photos (<strong>Storage saver</strong> and <strong>Original quality</strong>) so your media transfers cleanly without unnecessary re-compression.</div>
+      <div class="callout" data-lang="zh">这两个预设直接对齐 Google 相册的标准备份画质选项（<strong>节省存储空间</strong>与<strong>原画质</strong>），方便您的媒体在跨设备衔接时避免多余的二次压缩。</div>
       <div class="callout warn" data-lang="en"><strong>Motion Photo Video Codec:</strong> Keep <code>HEVC (Recommended · Faster)</code> by default for lossless speed. Only switch to <code>H.264 (Compatibility · Fixes Rotation)</code> if an older viewer rotates vertical motion clips sideways.</div>
       <div class="callout warn" data-lang="zh"><strong>动态照片视频编码：</strong>默认保持 <code>HEVC（推荐 · 无损更快）</code> 即可。仅当某些旧版播放器把竖拍动态片段错误横置显示时，再切换为 <code>H.264（兼容模式 · 修复旋转）</code>。</div>
     </section>
@@ -118,8 +120,8 @@
         <li data-lang="zh">点击已发现设备（或在<strong>设置</strong>中手动填写 IP、端口 <code>8787</code> 与可选访问口令），然后点击<strong>测试连接</strong>。</li>
         <li data-lang="en">Check the <strong>Filter</strong> summary pill in the Sync tab. By default Live2Motion scans <strong>Last 30 days+ · No screenshots</strong>. Tap the pill to jump to Settings and adjust Start Date, Excluded Albums, or media types; returning to Sync rescans automatically.</li>
         <li data-lang="zh">查看「同步」页中的<strong>当前筛选</strong>摘要栏（默认：<strong>近 30 天起 · 排除截屏</strong>）。点击即可直达设置调整起始日期、排除相簿或媒体类型；返回同步页会自动重新扫描。</li>
-        <li data-lang="en">Tap <strong>Sync Pending Items</strong>. Receiver health and storage floor are verified before scanning, and each converted file is uploaded with SHA-256 verification and removed from temp cache right away.</li>
-        <li data-lang="zh">点击<strong>同步待处理素材</strong>。任务会先检查接收端在线状态与剩余空间，每项经 SHA-256 校验上传成功后立即清理本地临时文件。</li>
+        <li data-lang="en">Tap <strong>Sync Pending Items</strong>. Receiver health and storage floor are verified before scanning, and each converted file is uploaded into the receiver's <code>DCIM</code> folder with SHA-256 verification and MediaStore indexing so Google Photos automatic backup picks it up seamlessly. Temp cache files are deleted immediately after transfer.</li>
+        <li data-lang="zh">点击<strong>同步待处理素材</strong>。任务会先检查接收端在线状态与剩余空间，每项经 SHA-256 校验上传至接收设备（如 Pixel / Android）的 <code>DCIM</code> 目录并触发媒体库索引，使 Google 相册自动备份无缝接管；传输完成后立即清理本地临时文件。</li>
       </ol>
     </section>
 
@@ -131,8 +133,8 @@
         <li data-lang="zh">在设置中保持开启<strong>在收藏文件名中添加 _L2MFAV 标记</strong>（默认开启），已收藏素材导出或同步时会自动附加 <code>_L2MFAV</code> 后缀。</li>
         <li data-lang="en">After syncing, tap <strong>Copy Keyword</strong> on the Favorites Helper row to copy <code>"L2MFAV"</code>.</li>
         <li data-lang="zh">同步完成后，在收藏助手栏点击<strong>复制关键词</strong>，复制搜索词 <code>"L2MFAV"</code>。</li>
-        <li data-lang="en">Paste <code>"L2MFAV"</code> into your destination photo library's search bar, select all matches to mark them as Favorite, then tap <strong>Mark Done</strong> in Live2Motion.</li>
-        <li data-lang="zh">在目标相册中搜索 <code>"L2MFAV"</code>，全选结果并设为收藏，然后回到 Live2Motion 点击<strong>标记已完成</strong>。</li>
+        <li data-lang="en">Paste <code>"L2MFAV"</code> into Google Photos (or your destination photo gallery) search bar, select all matches to mark them as Favorite, then tap <strong>Mark Done</strong> in Live2Motion.</li>
+        <li data-lang="zh">在 Google 相册（或目标相册）搜索栏粘贴 <code>"L2MFAV"</code>，全选结果并设为收藏，然后回到 Live2Motion 点击<strong>标记已完成</strong>。</li>
       </ol>
       <p data-lang="en">Note: Items that were already synced before you marked them as Favorite are not automatically re-uploaded.</p>
       <p data-lang="zh">提示：已经同步完成的旧素材若之后在手机上新增收藏，增量同步不会自动重新上传。</p>
@@ -185,6 +187,8 @@
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener"><span data-lang="en">Terms of Use (EULA)</span><span data-lang="zh">使用条款 (EULA)</span></a>
       </div>
     </div>
+    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google Photos, Pixel, and Android are trademarks of Google LLC. Live2Motion is an independent utility and is not affiliated with, sponsored by, or endorsed by Google LLC.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google 相册、Pixel 与 Android 均为 Google LLC 的商标。Live2Motion 为独立工具应用，与 Google LLC 无隶属、赞助或背书关系。</p>
   </footer>
 </body>
 </html>
