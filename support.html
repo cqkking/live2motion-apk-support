@@ -74,6 +74,17 @@
 
     <details class="faq-item">
       <summary>
+        <span data-lang="en">Google Play Protect shows a warning when installing the receiver APK on Pixel. Is it safe?</span>
+        <span data-lang="zh">在 Pixel 上安装接收端 APK 时 Google Play 保护机制弹出提示，是否安全？</span>
+      </summary>
+      <div class="faq-body">
+        <p data-lang="en">Yes. Because the companion receiver APK is distributed directly via GitHub Releases rather than the Play Store, Play Protect may show a standard prompt for new independent signing certificates. It is permanently signed with v1 + v2 + v3 schemes (Cert SHA-256: <code>89:CE:6C:B3:...19:24:EE</code>) and requests <strong>zero</strong> dangerous permissions (no broad storage, accessibility, or overlay access). Tap <strong>Scan app</strong> or <strong>More details &rarr; Install anyway</strong> to complete installation, and verify the APK SHA-256 on the <a href="guide.html#receiver-download" data-internal>User Guide</a> page if desired.</p>
+        <p data-lang="zh">是安全的。由于接收端 APK 通过 GitHub Releases 独立分发而非上架 Play 商店，Play 保护机制对新证书的侧载应用会弹出常规提示。本安装包采用永久固定证书（v1+v2+v3 签名，指纹 <code>89:CE:6C:B3:...19:24:EE</code>），且<strong>不申请</strong>全盘存储、无障碍或悬浮窗等任何高危权限。点击<strong>扫描应用</strong>或<strong>更多详情 &rarr; 仍然安装</strong>即可完成安装，也可前往<a href="guide.html#receiver-download" data-internal>使用说明</a>核对完整 SHA-256。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>
         <span data-lang="en">How do I restore purchases or manage my subscription?</span>
         <span data-lang="zh">如何恢复购买或管理年度订阅？</span>
       </summary>
