@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User Guide &amp; Protocol — Live2Motion</title>
+  <meta name="description" content="Complete user guide for Live2Motion: Local Convert, Transfer Modes, Motion Photo codecs, Wi-Fi LAN Sync, Favorites Helper, and open HTTP protocol.">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/lang.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" data-internal>
+        <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="rgba(37,99,235,0.12)"/>
+          <circle cx="32" cy="32" r="24" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="52 100" transform="rotate(-118 32 32)"/>
+          <circle cx="32" cy="32" r="16.5" stroke="#2563eb" stroke-width="3.5"/>
+          <path d="M28.5 23.5L40.5 32L28.5 40.5V23.5Z" fill="#2563eb"/>
+        </svg>
+        <span>Live2Motion</span>
+      </a>
+      <div class="nav-group">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html" data-internal><span data-lang="en">Overview</span><span data-lang="zh">概览</span></a>
+          <a href="guide.html" aria-current="page" data-internal><span data-lang="en">User Guide</span><span data-lang="zh">使用说明</span></a>
+          <a href="privacy.html" data-internal><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+          <a href="support.html" data-internal><span data-lang="en">Support</span><span data-lang="zh">支持与 FAQ</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="zh" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1 data-lang="en">User Guide &amp; Receiver Protocol</h1>
+      <h1 data-lang="zh">使用说明与接收端协议</h1>
+      <div class="page-meta">
+        <span data-lang="en">Live2Motion for iPhone &amp; iPad · Local Convert &amp; LAN Sync</span>
+        <span data-lang="zh">Live2Motion iPhone / iPad 版 · 本地转换与局域网同步</span>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2 data-lang="en">1. Local Convert (No Receiver Required)</h2>
+      <h2 data-lang="zh">1. 本地转换（无需接收端即可使用）</h2>
+      <ol>
+        <li data-lang="en">Open the <strong>Convert</strong> tab and tap the drop zone to pick up to 20 photos, Live Photos, or videos.</li>
+        <li data-lang="zh">切换至<strong>本地转换</strong>页签，点击选择区从相册挑选最多 20 项照片、实况照片或视频。</li>
+        <li data-lang="en">Choose <strong>Storage saver</strong> or <strong>Original quality</strong> directly in the panel. The active codec and still-photo policy appear beneath the summary.</li>
+        <li data-lang="zh">在面板中直接切换<strong>节省存储空间</strong>或<strong>原画质</strong>，下方会显示当前生效的视频编码与静态照片策略。</li>
+        <li data-lang="en">Tap <strong>Convert on Device</strong>. When finished, share items individually or tap <strong>Export All</strong> to save via Files, AirDrop, or the system Share Sheet.</li>
+        <li data-lang="zh">点击<strong>开始本地转换</strong>。完成后可逐项分享，或点击<strong>全部导出</strong>通过「文件」、隔空投送或系统分享面板保存。</li>
+      </ol>
+      <div class="callout" data-lang="en">Processed selections are cleared automatically after conversion so you don't accidentally convert the same batch twice.</div>
+      <div class="callout" data-lang="zh">转换完成后会自动清空已选列表，避免误触重复转换或重复消耗免费额度。</div>
+    </section>
+
+    <section class="panel">
+      <h2 data-lang="en">2. Transfer Modes &amp; Still Photo Policies</h2>
+      <h2 data-lang="zh">2. 传输模式与静态照片策略</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th><span data-lang="en">Mode / Option</span><span data-lang="zh">模式 / 选项</span></th>
+              <th><span data-lang="en">Still Photos</span><span data-lang="zh">静态照片</span></th>
+              <th><span data-lang="en">Live Photos</span><span data-lang="zh">实况照片</span></th>
+              <th><span data-lang="en">Videos</span><span data-lang="zh">视频</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong data-lang="en">Storage saver</strong><strong data-lang="zh">节省存储空间</strong></td>
+              <td data-lang="en">Resized to selected max resolution (default 16 MP, or Original); preserves Ultra HDR &amp; Display P3.</td>
+              <td data-lang="zh">按下方「静态照片最大分辨率」限制（默认 1600 万像素，可选原始分辨率），保留 Ultra HDR 与 P3 色域。</td>
+              <td data-lang="en">Muxed to single-file <code>*.MP.jpg</code>; still frame follows the still-photo max resolution setting.</td>
+              <td data-lang="zh">封装为单文件 <code>*.MP.jpg</code>，静态画面遵循静态照片最大分辨率设置。</td>
+              <td data-lang="en">Transcoded to 1080p original-fps 10-bit HEVC (HLG) or 8-bit SDR to save storage.</td>
+              <td data-lang="zh">超过 1080p 时硬压为 1080p 原帧率 10-bit HEVC（HLG）或 8-bit SDR。</td>
+            </tr>
+            <tr>
+              <td><strong data-lang="en">Original quality · Keep Original File</strong><strong data-lang="zh">原画质 · 保留原始文件（无损直传）</strong></td>
+              <td data-lang="en">RAW, DNG, ProRAW, PNG, TIFF, HEIC, and JPEG transfer byte-for-byte with zero re-encoding.</td>
+              <td data-lang="zh">RAW、DNG、ProRAW、PNG、TIFF、HEIC、JPEG 均按原文件字节无损直传，不做任何重编码。</td>
+              <td data-lang="en">Muxed to full-resolution single-file <code>*.MP.jpg</code> with Gain Map intact.</td>
+              <td data-lang="zh">封装为原始分辨率单文件 <code>*.MP.jpg</code>，完整保留增益图。</td>
+              <td data-lang="en">Lossless remux / raw copy with no resizing or video re-encoding; heals capture timestamps.</td>
+              <td data-lang="zh">无损封装或原文件直传，不缩容不重编码，回写准确拍摄时间。</td>
+            </tr>
+            <tr>
+              <td><strong data-lang="en">Original quality · Full-Res Compatible</strong><strong data-lang="zh">原画质 · 原分辨率兼容格式（转 JPEG）</strong></td>
+              <td data-lang="en">HEIC/JPEG pass through at full resolution; RAW/DNG/PNG/TIFF convert to full-res Ultra HDR JPEG &amp; strip invalid (0,0) GPS.</td>
+              <td data-lang="zh">HEIC/JPEG 原分辨率直传；RAW/DNG/PNG/TIFF 以原分辨率转为 Ultra HDR JPEG 并清洗异常 (0,0) 零坐标。</td>
+              <td data-lang="en">Muxed to full-resolution single-file <code>*.MP.jpg</code> with Gain Map intact.</td>
+              <td data-lang="zh">封装为原始分辨率单文件 <code>*.MP.jpg</code>，完整保留增益图。</td>
+              <td data-lang="en">Lossless remux / raw copy with no resizing or video re-encoding; heals capture timestamps.</td>
+              <td data-lang="zh">无损封装或原文件直传，不缩容不重编码，回写准确拍摄时间。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout warn" data-lang="en"><strong>Motion Photo Video Codec:</strong> Keep <code>HEVC (Recommended · Faster)</code> by default for lossless speed. Only switch to <code>H.264 (Compatibility · Fixes Rotation)</code> if an older viewer rotates vertical motion clips sideways.</div>
+      <div class="callout warn" data-lang="zh"><strong>动态照片视频编码：</strong>默认保持 <code>HEVC（推荐 · 无损更快）</code> 即可。仅当某些旧版播放器把竖拍动态片段错误横置显示时，再切换为 <code>H.264（兼容模式 · 修复旋转）</code>。</div>
+    </section>
+
+    <section class="panel">
+      <h2 data-lang="en">3. Local Wi-Fi LAN Sync</h2>
+      <h2 data-lang="zh">3. 局域网 Wi-Fi 批量同步</h2>
+      <ol>
+        <li data-lang="en">Ensure your iPhone/iPad and your local Wi-Fi receiver are on the same network. Live2Motion automatically discovers receivers advertising <code>_live2motion._tcp.</code> via Bonjour.</li>
+        <li data-lang="zh">确保 iPhone/iPad 与接收端处于同一 Wi-Fi 局域网，Live2Motion 会通过 Bonjour 自动发现广播 <code>_live2motion._tcp.</code> 的设备。</li>
+        <li data-lang="en">Tap a discovered device (or enter IP, port <code>8787</code>, and optional access token in <strong>Settings</strong>) and tap <strong>Test Connection</strong>.</li>
+        <li data-lang="zh">点击已发现设备（或在<strong>设置</strong>中手动填写 IP、端口 <code>8787</code> 与可选访问口令），然后点击<strong>测试连接</strong>。</li>
+        <li data-lang="en">Check the <strong>Filter</strong> summary pill in the Sync tab. By default Live2Motion scans <strong>Last 30 days+ · No screenshots</strong>. Tap the pill to jump to Settings and adjust Start Date, Excluded Albums, or media types; returning to Sync rescans automatically.</li>
+        <li data-lang="zh">查看「同步」页中的<strong>当前筛选</strong>摘要栏（默认：<strong>近 30 天起 · 排除截屏</strong>）。点击即可直达设置调整起始日期、排除相簿或媒体类型；返回同步页会自动重新扫描。</li>
+        <li data-lang="en">Tap <strong>Sync Pending Items</strong>. Receiver health and storage floor are verified before scanning, and each converted file is uploaded with SHA-256 verification and removed from temp cache right away.</li>
+        <li data-lang="zh">点击<strong>同步待处理素材</strong>。任务会先检查接收端在线状态与剩余空间，每项经 SHA-256 校验上传成功后立即清理本地临时文件。</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2 data-lang="en">4. Favorites Helper (_L2MFAV)</h2>
+      <h2 data-lang="zh">4. 收藏助手（_L2MFAV）</h2>
+      <ol>
+        <li data-lang="en">Keep <strong>Tag Favorites in Filename (_L2MFAV)</strong> enabled in Settings (on by default). Favorited items receive the neutral <code>_L2MFAV</code> filename suffix on export or sync.</li>
+        <li data-lang="zh">在设置中保持开启<strong>在收藏文件名中添加 _L2MFAV 标记</strong>（默认开启），已收藏素材导出或同步时会自动附加 <code>_L2MFAV</code> 后缀。</li>
+        <li data-lang="en">After syncing, tap <strong>Copy Keyword</strong> on the Favorites Helper row to copy <code>"L2MFAV"</code>.</li>
+        <li data-lang="zh">同步完成后，在收藏助手栏点击<strong>复制关键词</strong>，复制搜索词 <code>"L2MFAV"</code>。</li>
+        <li data-lang="en">Paste <code>"L2MFAV"</code> into your destination photo library's search bar, select all matches to mark them as Favorite, then tap <strong>Mark Done</strong> in Live2Motion.</li>
+        <li data-lang="zh">在目标相册中搜索 <code>"L2MFAV"</code>，全选结果并设为收藏，然后回到 Live2Motion 点击<strong>标记已完成</strong>。</li>
+      </ol>
+      <p data-lang="en">Note: Items that were already synced before you marked them as Favorite are not automatically re-uploaded.</p>
+      <p data-lang="zh">提示：已经同步完成的旧素材若之后在手机上新增收藏，增量同步不会自动重新上传。</p>
+    </section>
+
+    <section class="panel">
+      <h2 data-lang="en">5. Open LAN Receiver HTTP Protocol</h2>
+      <h2 data-lang="zh">5. 开放局域网接收端 HTTP 协议</h2>
+      <p data-lang="en">Live2Motion communicates with any compatible local HTTP server implementing these two endpoints over LAN (Bonjour service type <code>_live2motion._tcp.</code>):</p>
+      <p data-lang="zh">Live2Motion 可与任意实现以下两个标准 HTTP 接口的局域网接收端配合工作（Bonjour 服务类型 <code>_live2motion._tcp.</code>）：</p>
+
+      <h3>GET <code>/health</code></h3>
+      <p data-lang="en">Optional header: <code>X-Auth-Token</code>. Returns <code>200 OK</code> JSON:</p>
+      <p data-lang="zh">可选请求头：<code>X-Auth-Token</code>。返回 <code>200 OK</code> JSON：</p>
+      <pre><code>{
+  "status": "ok",
+  "device": "LAN Receiver",
+  "dest_dir": "DCIM/Live2Motion",
+  "free_bytes": 23541874688,
+  "free_gb": 21.93,
+  "min_free_gb": 5.0,
+  "low_space": false,
+  "media_scan_available": true,
+  "received_count": 42
+}</code></pre>
+
+      <h3>POST <code>/upload</code></h3>
+      <p data-lang="en">Streams raw binary bytes (<code>Content-Type: application/octet-stream</code>) with these headers:</p>
+      <p data-lang="zh">流式上传原始文件字节流（<code>Content-Type: application/octet-stream</code>），携带以下请求头：</p>
+      <ul>
+        <li><code>X-Filename</code> — Percent-encoded output filename (e.g. <code>IMG_4821.MP.jpg</code>)</li>
+        <li><code>X-SHA256</code> — Lowercase hex SHA-256 digest of the payload</li>
+        <li><code>Content-Length</code> — Exact byte length</li>
+        <li><code>X-Capture-Timestamp</code> — Optional Unix epoch seconds (e.g. <code>1796010525.000</code>)</li>
+        <li><code>X-Is-Favorite</code> — Optional <code>1</code> when the source item is favorited</li>
+        <li><code>X-Auth-Token</code> — Optional shared token</li>
+      </ul>
+      <p data-lang="en">Status codes: <code>200</code> accepted (JSON with <code>status</code>, <code>filename</code>, <code>size_bytes</code>, <code>sha256</code>, <code>free_gb</code>, <code>deduplicated</code>, <code>media_scanned</code>, <code>is_favorite</code>), <code>401</code> invalid token, <code>507</code> insufficient storage (circuit breaker pause).</p>
+      <p data-lang="zh">响应状态码：<code>200</code> 成功（返回含 <code>status</code>、<code>filename</code>、<code>size_bytes</code>、<code>sha256</code>、<code>free_gb</code>、<code>deduplicated</code>、<code>media_scanned</code>、<code>is_favorite</code> 的 JSON），<code>401</code> 口令错误，<code>507</code> 剩余空间不足（触发安全熔断暂停）。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Live2Motion</span>
+      <div class="footer-links">
+        <a href="index.html" data-internal><span data-lang="en">Overview</span><span data-lang="zh">概览</span></a>
+        <a href="privacy.html" data-internal><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="support.html" data-internal><span data-lang="en">Support</span><span data-lang="zh">支持与 FAQ</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener"><span data-lang="en">Terms of Use (EULA)</span><span data-lang="zh">使用条款 (EULA)</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
