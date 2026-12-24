@@ -4,7 +4,95 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support &amp; FAQ — Android Receiver for Live2Motion</title>
-  <meta name="description" content="Troubleshooting tips and FAQ for the Android companion receiver compatible with the Live2Motion LAN HTTP transfer protocol.">
+  <meta name="description" content="FAQ and troubleshooting for Android Receiver for Live2Motion: Pixel &amp; Google Photos Motion Photos, zero-cloud LAN security, Google Play availability, duplicate filenames, HTTP 507 low-storage safety, and HTTP 401 pairing codes.">
+  <link rel="canonical" href="https://cqkking.github.io/live2motion-apk-support/support">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Support &amp; FAQ — Android Receiver for Live2Motion">
+  <meta property="og:description" content="Answers on Pixel &amp; Google Photos Motion Photos, zero-cloud LAN transfers, why the APK is on GitHub Releases, SHA-256 deduplication, and HTTP 401 / 507 handling.">
+  <meta property="og:url" content="https://cqkking.github.io/live2motion-apk-support/support">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Support &amp; FAQ — Android Receiver for Live2Motion">
+  <meta name="twitter:description" content="Answers on Pixel &amp; Google Photos Motion Photos, zero-cloud LAN transfers, GitHub Releases verification, and HTTP 401 / 507 handling.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do received Motion Photos work with Pixel and Google Photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Received files are standard single-file Android Motion Photos (*.MP.jpg: JPEG + embedded MP4 + Container:Directory XMP metadata), saved byte-for-byte without re-encoding into DCIM/Live2Motion via Android MediaStore. Ultra HDR, Display P3, and ISO 21496-1 metadata remain intact so Pixel, Google Photos, and Android galleries play them natively without splitting into JPG + MOV."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why isn't the Motion Photo play badge appearing in Google Photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the file keeps its exact .MP.jpg compound extension and resides in DCIM/Live2Motion (or DCIM/Camera). Filename collisions automatically preserve compound suffixes (for example IMG_1234.MP.jpg becomes IMG_1234_1.MP.jpg). Direct local Wi-Fi transfer with SHA-256 verification avoids recompression that strips embedded MP4 or XMP metadata."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check backup status, timestamps, and favorites in Google Photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Swipe up on any photo in Google Photos to inspect its backup status (Backed up vs. Waiting for Wi-Fi) and original capture timestamp. Under Photos settings -> Backup -> Back up device folders, verify Live2Motion is enabled. For favorites, the receiver forwards X-Is-Favorite to Android MediaStore; if your sender appends _L2MFAV, search \"L2MFAV\" in Google Photos to batch-favorite matching items."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why isn't the Android receiver APK on Google Play?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Independent developer accounts on Google Play face lengthy closed-testing requirements (12-20 testers for 14 continuous days) even for a small local LAN utility. Instead, the APK is distributed directly on GitHub Releases with a permanent v1+v2+v3 signing certificate, published SHA-256 checksum, open HTTP protocol docs, and minimal MediaStore permissions (no broad storage, accessibility, or overlay access)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this app upload my photos to any cloud server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Transfers run 100% over your local Wi-Fi network directly into DCIM/Live2Motion on your Android device — no PC or Mac required, zero cloud relay servers, zero accounts, and zero analytics trackers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Play Protect shows a prompt when installing the receiver APK. Is it safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because the APK is distributed directly via GitHub Releases rather than the Play Store, Play Protect may show a standard prompt for new signing certificates. It is permanently signed with v1+v2+v3 schemes and requests zero dangerous permissions. Tap Scan app or More details -> Install anyway, and verify the APK SHA-256 checksum on the Setup & Protocol page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why am I getting HTTP 401 when testing connection or uploading?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The receiver enforces X-Auth-Token by default using the 6-digit pairing code generated on first launch (with no lockout). Check the 6-digit code displayed on the Android receiver screen and enter it into your sender app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The Android receiver is not showing up automatically over Wi-Fi.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm both devices are on the same Wi-Fi network without client isolation, ensure local network permission is enabled on the sender device, or enter the receiver IP address and port (default 8787) manually."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does low-storage protection work on 64 GB devices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Before accepting each upload, the receiver checks remaining free space against your configured safety floor (default 5.0 GB). If storage would drop below that threshold, it returns HTTP 507 so the sender pauses cleanly before filling up the device. Existing files are also skipped via SHA-256 incremental deduplication."
+      }
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/lang.js"></script>
 </head>
@@ -40,8 +128,8 @@
       <h1 data-lang="en">Support &amp; FAQ</h1>
       <h1 data-lang="zh">支持与常见问题</h1>
       <div class="page-meta">
-        <span data-lang="en">Android Receiver Troubleshooting &amp; Contact</span>
-        <span data-lang="zh">Android 接收端排查与反馈</span>
+        <span data-lang="en">Pixel, Google Photos &amp; Android Receiver Troubleshooting</span>
+        <span data-lang="zh">Pixel、Google 相册与 Android 接收端排查</span>
       </div>
     </div>
 
@@ -51,6 +139,72 @@
     </div>
 
     <details class="faq-item" open>
+      <summary>
+        <span data-lang="en">How do received Motion Photos work with Pixel and Google Photos?</span>
+        <span data-lang="zh">接收到的动态照片如何与 Pixel 和 Google 相册配合使用？</span>
+      </summary>
+      <div class="faq-body">
+        <p data-lang="en">Received files are standard single-file Android Motion Photos (<code>*.MP.jpg</code>: JPEG + embedded MP4 + Container:Directory XMP metadata), saved <strong>byte-for-byte without re-encoding</strong> into <code>DCIM/Live2Motion</code> via Android MediaStore. <code>Ultra HDR</code>, <code>Display P3</code>, and <code>ISO 21496-1</code> metadata stay intact without splitting Live Photos into separate <code>JPG + MOV</code> files, so Google Photos, Pixel, and mainstream Android galleries play them natively under your existing backup settings (<strong>Storage saver</strong> or <strong>Original quality</strong>). See the step-by-step walkthrough in <a href="guide.html#pixel-google-photos" data-internal>Setup &amp; Protocol</a>.</p>
+        <p data-lang="zh">接收到的文件采用标准单文件 Android 动态照片格式（<code>*.MP.jpg</code>：JPEG + 内嵌 MP4 + Container:Directory XMP 元数据），经 Android MediaStore <strong>零重编码按原字节写入</strong> <code>DCIM/Live2Motion</code>。完整保留 <code>Ultra HDR</code>、<code>Display P3</code> 与 <code>ISO 21496-1</code> 元数据，避免实况照片裂成独立的 <code>JPG + MOV</code>，可在 Google 相册、Pixel 及主流 Android 相册中直接播放并交由现有备份设置（<strong>节省存储空间</strong>或<strong>原画质</strong>）接管。完整步骤请参阅<a href="guide.html#pixel-google-photos" data-internal>安装与协议</a>。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>
+        <span data-lang="en">Why isn't the Motion Photo play badge appearing in Google Photos?</span>
+        <span data-lang="zh">为什么在 Google 相册里没有看到动态照片播放标记？</span>
+      </summary>
+      <div class="faq-body">
+        <p data-lang="en">Confirm the file keeps its exact <code>.MP.jpg</code> compound extension (even on name collisions, <code>IMG_1234.MP.jpg</code> becomes <code>IMG_1234_1.MP.jpg</code>) and resides in <code>DCIM/Live2Motion</code> (or <code>DCIM/Camera</code>). Messaging apps or cloud tools that recompress JPEGs can strip the embedded MP4 and XMP metadata; transferring directly over local Wi-Fi preserves the full file byte-for-byte with SHA-256 verification.</p>
+        <p data-lang="zh">请确认文件完整保留了 <code>.MP.jpg</code> 复合扩展名（重名时自动保存为 <code>IMG_1234_1.MP.jpg</code>）并位于 <code>DCIM/Live2Motion</code>（或 <code>DCIM/Camera</code>）目录。通过聊天软件或网盘二次压缩 JPEG 可能会丢失内嵌 MP4 与 XMP 元数据；使用局域网 Wi-Fi 直传可经 SHA-256 校验按原字节完整保存。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>
+        <span data-lang="en">How do I check backup status, timestamps, and favorites in Google Photos?</span>
+        <span data-lang="zh">如何在 Google 相册中检查备份状态、拍摄时间与收藏？</span>
+      </summary>
+      <div class="faq-body">
+        <p data-lang="en">Swipe up on any photo in Google Photos to inspect its backup status (<strong>Backed up</strong> vs. <strong>Waiting for Wi-Fi</strong>) and original capture timestamp. Under <strong>Photos settings &rarr; Backup &rarr; Back up device folders</strong>, verify <code>Live2Motion</code> is enabled. For favorites, the receiver forwards <code>X-Is-Favorite</code> to Android <code>MediaStore</code>; if your sender appends <code>_L2MFAV</code>, search <code>"L2MFAV"</code> in Google Photos to batch-favorite those items.</p>
+        <p data-lang="zh">在 Google 相册中上滑任意照片详情页，即可查看备份状态（<strong>已备份</strong>或<strong>等待 Wi-Fi</strong>）及原始拍摄时间。前往<strong>相册设置 &rarr; 备份 &rarr; 备份设备文件夹</strong>确认已开启 <code>Live2Motion</code>。收藏方面，接收端会将 <code>X-Is-Favorite</code> 写入 Android <code>MediaStore</code>；若发送端附加了 <code>_L2MFAV</code> 后缀，可在 Google 相册搜索 <code>"L2MFAV"</code> 批量补标收藏。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>
+        <span data-lang="en">Why isn't the Android receiver APK on Google Play?</span>
+        <span data-lang="zh">为什么 Android 接收端 APK 没有上架 Google Play？</span>
+      </summary>
+      <div class="faq-body">
+        <p data-lang="en">New independent developer accounts on Google Play face lengthy closed-testing requirements (12–20 testers for 14 continuous days) even for a small local LAN utility. Instead, the APK is distributed directly via GitHub Releases with a permanent v1 + v2 + v3 signing certificate, published SHA-256 checksum, open HTTP protocol docs, and minimal <code>MediaStore</code> permissions — requesting zero broad storage (<code>READ/MANAGE_EXTERNAL_STORAGE</code>), accessibility, or overlay permissions.</p>
+        <p data-lang="zh">Google Play 对独立开发者新账号设置了较长的封闭测试门槛（需连续 14 天凑齐 12–20 位测试者），哪怕是极轻量的局域网工具也不例外。因此本接收端直接通过 GitHub Releases 分发，采用永久固定 v1 + v2 + v3 签名证书、公开 SHA-256 校验值与 HTTP 协议文档，并仅申请极简 <code>MediaStore</code> 写入权限（不申请全盘存储、无障碍或悬浮窗权限）。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>
+        <span data-lang="en">Does this app upload my photos to any cloud server?</span>
+        <span data-lang="zh">这个接收端会把我的照片上传到云端服务器吗？</span>
+      </summary>
+      <div class="faq-body">
+        <p data-lang="en">No. Transfers run 100% over your local Wi-Fi network directly into <code>DCIM/Live2Motion</code> on your Android device — no PC or Mac required, zero cloud relay servers, zero user accounts, and zero analytics trackers.</p>
+        <p data-lang="zh">不会。所有传输均 100% 走本地家庭 Wi-Fi 局域网直写 Android 设备的 <code>DCIM/Live2Motion</code> 目录 — 无需电脑中转，零云服务器，无需注册账号，也不含任何统计追踪 SDK。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>
+        <span data-lang="en">How does low-storage protection work on 64 GB devices?</span>
+        <span data-lang="zh">64 GB 等小容量设备如何防止传输写爆存储？</span>
+      </summary>
+      <div class="faq-body">
+        <p data-lang="en">Before accepting each file, the receiver checks free space against your configured safety floor (default <code>5.0 GB</code>). If storage would drop below that floor, it responds with <code>HTTP 507</code> so the sender pauses cleanly before filling up the device. Already-transferred files are also skipped via <code>SHA-256</code> incremental deduplication.</p>
+        <p data-lang="zh">接收端在写入每个文件前都会核对剩余空间与安全阈值（默认 <code>5.0 GB</code>）。若写入后将低于阈值，接收端会返回 <code>HTTP 507</code> 通知发送端安全暂停，避免写爆 64 GB 等小容量设备。同时通过 <code>SHA-256</code> 增量去重自动跳过已传输文件。</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
       <summary>
         <span data-lang="en">Play Protect shows a prompt when installing the receiver APK. Is it safe?</span>
         <span data-lang="zh">安装接收端 APK 时 Play 保护机制弹出提示，是否安全？</span>
@@ -89,17 +243,6 @@
       </div>
     </details>
 
-    <details class="faq-item">
-      <summary>
-        <span data-lang="en">Where are received files saved on Android?</span>
-        <span data-lang="zh">接收到的文件保存在 Android 设备的哪里？</span>
-      </summary>
-      <div class="faq-body">
-        <p data-lang="en">Files are saved through Android MediaStore into <code>DCIM/Live2Motion</code> and indexed automatically so standard gallery apps can see them right away.</p>
-        <p data-lang="zh">文件会通过 Android MediaStore 写入 <code>DCIM/Live2Motion</code> 目录并自动触发媒体库索引，方便本地相册即时浏览。</p>
-      </div>
-    </details>
-
     <div class="section-label">
       <span data-lang="en">Contact &amp; Bug Reports</span>
       <span data-lang="zh">联系与反馈</span>
@@ -132,8 +275,10 @@
         <a href="https://github.com/cqkking/live2motion-apk-support/issues" rel="noopener"><span data-lang="en">GitHub Issues</span><span data-lang="zh">问题反馈</span></a>
       </div>
     </div>
-    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.</p>
-    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">兼容 Live2Motion 局域网传输协议的独立第三方接收端，与 iOS 应用分开维护。</p>
+    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google Photos, Pixel, and Android are trademarks of Google LLC.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google 相册、Pixel 与 Android 均为 Google LLC 的商标。</p>
+    <p data-lang="en" style="max-width: 960px; margin: 6px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 6px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">兼容 Live2Motion 局域网传输协议的独立第三方接收端，与 iOS 应用分开维护。</p>
   </footer>
 </body>
 </html>

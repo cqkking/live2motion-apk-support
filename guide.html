@@ -3,8 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Setup &amp; Protocol — Android Receiver for Live2Motion</title>
-  <meta name="description" content="Installation steps, SHA-256 verification, LAN setup, and HTTP protocol reference for the Android companion receiver compatible with Live2Motion.">
+  <title>Setup, Pixel &amp; Google Photos Guide — Android Receiver for Live2Motion</title>
+  <meta name="description" content="No PC or Mac required: install Android Receiver for Live2Motion (v0.3.1), preserve byte-for-byte Ultra HDR / Display P3 / ISO 21496-1 *.MP.jpg Motion Photos on Pixel and Google Photos, and review the LAN HTTP protocol.">
+  <link rel="canonical" href="https://cqkking.github.io/live2motion-apk-support/guide">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Setup, Pixel &amp; Google Photos Guide — Android Receiver for Live2Motion">
+  <meta property="og:description" content="Step-by-step setup for v0.3.1, byte-for-byte *.MP.jpg Motion Photo checks on Pixel &amp; Google Photos, duplicate filename safety, HTTP 507 low-storage protection, and LAN protocol.">
+  <meta property="og:url" content="https://cqkking.github.io/live2motion-apk-support/guide">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Setup, Pixel &amp; Google Photos Guide — Android Receiver for Live2Motion">
+  <meta name="twitter:description" content="Step-by-step setup for v0.3.1, byte-for-byte *.MP.jpg Motion Photo checks on Pixel &amp; Google Photos, and LAN HTTP protocol.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/lang.js"></script>
 </head>
@@ -37,19 +45,19 @@
 
   <main>
     <div class="page-header">
-      <h1 data-lang="en">Setup &amp; Receiver HTTP Protocol</h1>
-      <h1 data-lang="zh">安装说明与接收端 HTTP 协议</h1>
+      <h1 data-lang="en">Setup, Pixel / Google Photos Guide &amp; Protocol</h1>
+      <h1 data-lang="zh">安装、Pixel / Google 相册使用与协议指南</h1>
       <div class="page-meta">
-        <span data-lang="en">Android Receiver for Live2Motion · Local Wi-Fi Transfer</span>
-        <span data-lang="zh">Live2Motion Android 接收端 · 局域网 Wi-Fi 接收</span>
+        <span data-lang="en">Android Receiver for Live2Motion · v0.3.1 · Local Wi-Fi Transfer</span>
+        <span data-lang="zh">Live2Motion Android 接收端 · v0.3.1 · 局域网 Wi-Fi 接收</span>
       </div>
     </div>
 
     <section class="panel" id="receiver-download">
       <h2 data-lang="en">1. Download &amp; Install the Android Receiver APK</h2>
       <h2 data-lang="zh">1. 下载与安装 Android 接收端 APK</h2>
-      <p data-lang="en">Install this companion app on an Android device (Android 10–13 / API 29–33) to receive media files over local Wi-Fi directly into <code>DCIM/Live2Motion</code>. Signed permanently with APK Signature Scheme v1 + v2 + v3 for seamless upgrades without losing local history.</p>
-      <p data-lang="zh">在 Android 设备（Android 10–13 / API 29–33）上安装本伴侣接收端应用，即可通过局域网 Wi-Fi 接收文件并写入 <code>DCIM/Live2Motion</code> 目录。安装包使用永久固定证书（v1 + v2 + v3 签名），后续版本可无缝覆盖升级，不丢失本地记录。</p>
+      <p data-lang="en">Install this companion app on a Pixel or Android device (Android 10–13 / API 29–33) to receive media files over local Wi-Fi directly into <code>DCIM/Live2Motion</code>. Signed permanently with APK Signature Scheme v1 + v2 + v3 for seamless upgrades without losing local history.</p>
+      <p data-lang="zh">在 Pixel 或其他 Android 设备（Android 10–13 / API 29–33）上安装本伴侣接收端应用，即可通过局域网 Wi-Fi 接收文件并写入 <code>DCIM/Live2Motion</code> 目录。安装包使用永久固定证书（v1 + v2 + v3 签名），后续版本可无缝覆盖升级，不丢失本地记录。</p>
 
       <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0;">
         <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-apk-support/releases/download/receiver-v0.3.1/Live2MotionReceiver-v0.3.1.apk" rel="noopener">
@@ -67,12 +75,12 @@ APK SHA-256:  503fc562944d041fccd3dfd668b8bdcc858d9456fe19f765ca41494084db75c5
 Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:DD:7A:D2:91:45:4C:60:19:24:EE</code></pre>
 
       <ol>
-        <li data-lang="en">Download <code>Live2MotionReceiver-v0.3.1.apk</code> on your Android device and tap it to install. Allow your browser or Files app to install unknown apps if prompted.</li>
-        <li data-lang="zh">在 Android 设备上下载 <code>Live2MotionReceiver-v0.3.1.apk</code> 并点击安装；如系统提示，允许浏览器或文件管理器「安装未知应用」。</li>
+        <li data-lang="en">Download <code>Live2MotionReceiver-v0.3.1.apk</code> on your Pixel or Android device and tap it to install. Allow your browser or Files app to install unknown apps if prompted.</li>
+        <li data-lang="zh">在 Pixel 或 Android 设备上下载 <code>Live2MotionReceiver-v0.3.1.apk</code> 并点击安装；如系统提示，允许浏览器或文件管理器「安装未知应用」。</li>
         <li data-lang="en">If Play Protect displays a standard prompt for an app outside the Play Store, tap <strong>Scan app</strong> (recommended) or <strong>More details &rarr; Install anyway</strong>.</li>
         <li data-lang="zh">如 Play 保护机制弹出未上架应用的常规提示，点击<strong>扫描应用</strong>（推荐）或<strong>更多详情 &rarr; 仍然安装</strong>即可完成安装。</li>
-        <li data-lang="en">Open the receiver app, tap to start the local service, and keep both devices on the same Wi-Fi network.</li>
-        <li data-lang="zh">打开接收端应用并启动接收服务，确保发送端与接收端连接同一局域网 Wi-Fi。</li>
+        <li data-lang="en">Open the receiver app, note the 6-digit pairing code displayed on screen, tap <strong>Start Receiver</strong>, and keep both devices on the same Wi-Fi network.</li>
+        <li data-lang="zh">打开接收端应用，记下屏幕显示的 6 位配对码，点击<strong>启动接收服务</strong>，并确保发送端与接收端连接同一局域网 Wi-Fi。</li>
       </ol>
 
       <div class="callout ok" data-lang="en"><strong>Minimal Permissions:</strong> The receiver uses Android MediaStore and requests <strong>no</strong> broad storage (<code>READ/MANAGE_EXTERNAL_STORAGE</code>), accessibility, overlay, or installer permissions.</div>
@@ -92,9 +100,59 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
       </ol>
     </section>
 
+    <section class="panel" id="pixel-google-photos">
+      <h2 data-lang="en">3. Viewing &amp; Backing Up Motion Photos on Pixel &amp; Google Photos</h2>
+      <h2 data-lang="zh">3. 在 Pixel 与 Google 相册中查看与备份动态照片</h2>
+      <p data-lang="en">Received files are standard single-file Android Motion Photos (<code>*.MP.jpg</code>): a still JPEG image with an embedded MP4 video clip and standard <code>Container:Directory</code> XMP metadata. They play natively in Pixel's gallery, Google Photos, and most modern Android gallery apps.</p>
+      <p data-lang="zh">接收到的动态照片采用标准单文件 Android Motion Photo 格式（<code>*.MP.jpg</code>：静态 JPEG + 内嵌 MP4 视频 + 标准 <code>Container:Directory</code> XMP 元数据），可直接兼容 Pixel 相册、Google 相册以及主流 Android 相册。</p>
+
+      <h3 data-lang="en">Step A — Confirm files are in DCIM / Gallery</h3>
+      <h3 data-lang="zh">步骤 A — 确认文件位于 DCIM / 相册目录</h3>
+      <ol>
+        <li data-lang="en">Files transferred through the Android receiver are written automatically via <code>MediaStore</code> into <strong><code>DCIM/Live2Motion</code></strong> and indexed immediately.</li>
+        <li data-lang="zh">通过 Android 接收端传输的文件会经 <code>MediaStore</code> 自动写入 <strong><code>DCIM/Live2Motion</code></strong> 并即时触发媒体库索引。</li>
+        <li data-lang="en">Files are saved <strong>byte-for-byte without re-encoding</strong> (no PC or Mac required), keeping <code>Ultra HDR</code>, <code>Display P3</code>, and <code>ISO 21496-1</code> metadata intact so Live Photos stay single-file <code>*.MP.jpg</code> instead of splitting into <code>JPG + MOV</code>. On filename collisions, compound suffixes are preserved automatically (<code>IMG_1234.MP.jpg</code> &rarr; <code>IMG_1234_1.MP.jpg</code>).</li>
+        <li data-lang="zh">文件全程<strong>免电脑、零重编码按原字节写入</strong>，完整保留 <code>Ultra HDR</code>、<code>Display P3</code> 与 <code>ISO 21496-1</code> 元数据，避免实况照片裂成独立的 <code>JPG + MOV</code>。遇重名文件时自动保留复合后缀（<code>IMG_1234.MP.jpg</code> &rarr; <code>IMG_1234_1.MP.jpg</code>）。</li>
+        <li data-lang="en"><strong>SHA-256 incremental deduplication &amp; low-storage safety:</strong> Already-received payloads are skipped automatically, and if free storage drops below the configured safety floor, the receiver responds with <code>HTTP 507</code> to pause cleanly before filling up smaller-capacity devices (such as 64 GB phones).</li>
+        <li data-lang="zh"><strong>SHA-256 增量去重与低空间保护：</strong>已接收过的相同文件会自动跳过；若剩余空间低于安全阈值，接收端返回 <code>HTTP 507</code> 并安全暂停，避免 64 GB 等小容量设备写爆存储。</li>
+        <li data-lang="en">If you copied a <code>*.MP.jpg</code> file manually (for example via USB or a file manager), move it into <strong><code>DCIM/Live2Motion</code></strong> or <strong><code>DCIM/Camera</code></strong> so Google Photos and your gallery app index it right away. Keep the compound <code>.MP.jpg</code> extension intact.</li>
+        <li data-lang="zh">如果通过 USB 或文件管理器手动导入 <code>*.MP.jpg</code> 文件，请将其移动至 <strong><code>DCIM/Live2Motion</code></strong> 或 <strong><code>DCIM/Camera</code></strong> 目录，并保持 <code>.MP.jpg</code> 复合扩展名完整，以便相册正确识别动态信息。</li>
+        <li data-lang="en">Tap <strong>Open Gallery</strong> inside the receiver app to jump straight into your device gallery.</li>
+        <li data-lang="zh">点击接收端内的<strong>打开相册</strong>按钮即可快速进入系统相册查看。</li>
+      </ol>
+
+      <h3 data-lang="en">Step B — Verify the Motion Photo badge &amp; playback in Google Photos</h3>
+      <h3 data-lang="zh">步骤 B — 在 Google 相册中确认动态照片标记与播放效果</h3>
+      <ol>
+        <li data-lang="en">Open <strong>Google Photos</strong> and tap a transferred <code>*.MP.jpg</code> photo.</li>
+        <li data-lang="zh">打开 <strong>Google 相册</strong>，点开一张已接收的 <code>*.MP.jpg</code> 照片。</li>
+        <li data-lang="en">Look for the <strong>Motion Photo play badge</strong> (circle with a play icon) in the top-right corner of the photo viewer. If playback is paused, tap the icon or swipe up on the photo details sheet to confirm the embedded clip is detected.</li>
+        <li data-lang="zh">查看预览右上角的<strong>动态照片播放图标</strong>（圆形播放标记）。如未自动播放，可点击该图标或上滑查看详情卡片确认动态视频已正确识别。</li>
+        <li data-lang="en">To verify timestamps, swipe up on the photo in Google Photos and check the date and time match the original capture date supplied via <code>X-Capture-Timestamp</code>.</li>
+        <li data-lang="zh">上滑照片详情页即可核对拍摄日期与时间，确认已按 <code>X-Capture-Timestamp</code> 保留原始拍摄时间。</li>
+      </ol>
+
+      <h3 data-lang="en">Step C — Check backup folder, Wi-Fi settings &amp; favorites</h3>
+      <h3 data-lang="zh">步骤 C — 检查备份文件夹、Wi-Fi 备份设置与收藏标记</h3>
+      <ol>
+        <li data-lang="en">In Google Photos, open <strong>Profile icon &rarr; Photos settings &rarr; Backup</strong>.</li>
+        <li data-lang="zh">在 Google 相册中打开<strong>头像 &rarr; 相册设置 &rarr; 备份</strong>。</li>
+        <li data-lang="en">Check <strong>Backup quality</strong> (<strong>Storage saver</strong> or <strong>Original quality</strong>, matching your own Google account plan and preferences) and open <strong>Mobile data usage</strong> if you want backups to run strictly over <strong>Wi-Fi</strong>.</li>
+        <li data-lang="zh">确认<strong>备份画质</strong>（根据个人账号方案选择<strong>节省存储空间</strong>或<strong>原画质</strong>），如仅希望在 Wi-Fi 下备份，可在<strong>移动数据使用量</strong>中保持仅使用 Wi-Fi 上传。</li>
+        <li data-lang="en">Open <strong>Back up device folders</strong> and confirm the <strong><code>Live2Motion</code></strong> folder is toggled <strong>on</strong> if it is not already covered under your default Camera folder.</li>
+        <li data-lang="zh">进入<strong>备份设备文件夹</strong>，确认 <strong><code>Live2Motion</code></strong> 文件夹开关已打开（确保该目录内的照片与视频会纳入自动备份）。</li>
+        <li data-lang="en">To check backup status on any item, pull up the photo details sheet in Google Photos to see whether it shows <strong>Backed up</strong> or <strong>Waiting for Wi-Fi</strong>.</li>
+        <li data-lang="zh">在 Google 相册中上滑任意照片的详情页，即可查看其当前状态是<strong>已备份</strong>还是<strong>等待 Wi-Fi</strong>。</li>
+        <li data-lang="en"><strong>Favorites metadata:</strong> The receiver forwards <code>X-Is-Favorite</code> to Android <code>MediaStore</code>. For cross-app favorites matching in Google Photos, if your sender appended the optional <code>_L2MFAV</code> filename marker, search <code>"L2MFAV"</code> inside Google Photos, select the matching items, and tap <strong>Favorite</strong> (star icon) in bulk.</li>
+        <li data-lang="zh"><strong>收藏标记同步：</strong>接收端会将 <code>X-Is-Favorite</code> 写入 Android <code>MediaStore</code>。如需在 Google 相册内批量补标收藏，可在发送端开启可选的 <code>_L2MFAV</code> 文件名后缀，随后在 Google 相册搜索栏输入 <code>"L2MFAV"</code>，全选结果并点击<strong>收藏</strong>（星标）即可。</li>
+      </ol>
+      <div class="callout" data-lang="en">This receiver only writes files locally to your Android device over Wi-Fi; it does not sign in to your Google account or upload anything to external servers.</div>
+      <div class="callout" data-lang="zh">本接收端仅通过局域网 Wi-Fi 将文件写入本地 Android 设备，不会登录您的 Google 账号，也不会向任何外部服务器上传数据。</div>
+    </section>
+
     <section class="panel">
-      <h2 data-lang="en">3. LAN Receiver HTTP Protocol</h2>
-      <h2 data-lang="zh">3. 局域网接收端 HTTP 协议</h2>
+      <h2 data-lang="en">4. LAN Receiver HTTP Protocol</h2>
+      <h2 data-lang="zh">4. 局域网接收端 HTTP 协议</h2>
       <p data-lang="en">This receiver implements the two standard local HTTP endpoints over LAN (Bonjour service type <code>_live2motion._tcp.</code>):</p>
       <p data-lang="zh">本接收端实现以下两个标准局域网 HTTP 接口（Bonjour 服务类型 <code>_live2motion._tcp.</code>）：</p>
 
@@ -138,8 +196,10 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
         <a href="https://github.com/cqkking/live2motion-apk-support/issues" rel="noopener"><span data-lang="en">GitHub Issues</span><span data-lang="zh">问题反馈</span></a>
       </div>
     </div>
-    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.</p>
-    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">兼容 Live2Motion 局域网传输协议的独立第三方接收端，与 iOS 应用分开维护。</p>
+    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google Photos, Pixel, and Android are trademarks of Google LLC.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google 相册、Pixel 与 Android 均为 Google LLC 的商标。</p>
+    <p data-lang="en" style="max-width: 960px; margin: 6px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 6px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">兼容 Live2Motion 局域网传输协议的独立第三方接收端，与 iOS 应用分开维护。</p>
   </footer>
 </body>
 </html>

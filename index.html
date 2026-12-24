@@ -3,8 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Android Receiver for Live2Motion</title>
-  <meta name="description" content="Independent companion app compatible with the Live2Motion local Wi-Fi HTTP transfer protocol.">
+  <title>Android Receiver for Live2Motion — Motion Photos for Pixel &amp; Google Photos</title>
+  <meta name="description" content="Independent companion Android receiver compatible with the Live2Motion LAN transfer protocol. No PC or Mac required: receive byte-for-byte *.MP.jpg Motion Photos (Ultra HDR, Display P3, ISO 21496-1) into DCIM on Pixel and Android devices with SHA-256 deduplication.">
+  <link rel="canonical" href="https://cqkking.github.io/live2motion-apk-support/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Android Receiver for Live2Motion — Motion Photos for Pixel &amp; Google Photos">
+  <meta property="og:description" content="No PC or Mac required. Receive standard *.MP.jpg Motion Photos byte-for-byte (Ultra HDR, Display P3, ISO 21496-1) into DCIM on Pixel and Android devices over local Wi-Fi.">
+  <meta property="og:url" content="https://cqkking.github.io/live2motion-apk-support/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Android Receiver for Live2Motion — Motion Photos for Pixel &amp; Google Photos">
+  <meta name="twitter:description" content="No PC or Mac required. Receive standard *.MP.jpg Motion Photos byte-for-byte into DCIM on Pixel and Android devices over local Wi-Fi.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/lang.js"></script>
 </head>
@@ -59,12 +67,12 @@
       <h1 data-lang="en">Android Receiver for Live2Motion</h1>
       <h1 data-lang="zh">Live2Motion Android 接收端</h1>
 
-      <p data-lang="en">Independent companion app compatible with the Live2Motion LAN transfer protocol (<code>GET /health</code> &amp; <code>POST /upload</code>). Receive media directly into your Android device's <code>DCIM/Live2Motion</code> folder over local Wi-Fi with SHA-256 verification and minimal permissions.</p>
-      <p data-lang="zh">兼容 Live2Motion 局域网传输协议（<code>GET /health</code> 与 <code>POST /upload</code>）的独立伴侣接收端应用。通过局域网 Wi-Fi 将媒体直接写入 Android 设备的 <code>DCIM/Live2Motion</code> 目录，支持 SHA-256 校验与极简权限设计。</p>
+      <p data-lang="en">Independent companion app compatible with the Live2Motion LAN transfer protocol (<code>GET /health</code> &amp; <code>POST /upload</code>). Receive standard Android Motion Photos (<code>*.MP.jpg</code>: JPEG + embedded MP4 + XMP metadata) straight into <code>DCIM/Live2Motion</code> on Pixel and Android devices — ready for smooth playback and backup in Google Photos and mainstream Android galleries.</p>
+      <p data-lang="zh">兼容 Live2Motion 局域网传输协议（<code>GET /health</code> 与 <code>POST /upload</code>）的独立伴侣接收端应用。将标准 Android 动态照片（<code>*.MP.jpg</code>：JPEG + 内嵌 MP4 + XMP 元数据）通过局域网 Wi-Fi 直接写入 Pixel 与其他 Android 设备的 <code>DCIM/Live2Motion</code> 目录，方便在 Google 相册及主流 Android 相册中直接播放与备份。</p>
 
       <div class="badge-row">
+        <span class="pill accent">*.MP.jpg Motion Photo</span>
         <span class="pill accent">Android 10–13 (API 29–33)</span>
-        <span class="pill accent">LAN HTTP · SHA-256</span>
         <span class="pill online" data-lang="en">Local Network Only · No Cloud</span>
         <span class="pill online" data-lang="zh">仅限局域网 · 无云端</span>
         <span class="pill warning" data-lang="en">v0.3.1 · 6-Digit Pairing Code</span>
@@ -73,21 +81,23 @@
     </section>
 
     <div class="section-label">
-      <span data-lang="en">Download APK</span>
-      <span data-lang="zh">下载安装包</span>
+      <span data-lang="en">Download APK &amp; Quick Workflow</span>
+      <span data-lang="zh">下载安装包与快速工作流</span>
     </div>
 
     <div class="panel">
-      <p data-lang="en">Download the latest Android receiver APK (<code>v0.3.1</code>, ~9.6 MB) and verify its SHA-256 checksum before installing.</p>
-      <p data-lang="zh">下载最新版 Android 接收端 APK（<code>v0.3.1</code>，约 9.6 MB），建议安装前核对 SHA-256 校验值。</p>
+      <p data-lang="en" style="font-family: var(--font-mono); font-size: 13px; color: var(--ink); margin-bottom: 10px;">Compatible Sender &rarr; Android Receiver (DCIM/Live2Motion) &rarr; Google Photos / Gallery</p>
+      <p data-lang="zh" style="font-family: var(--font-mono); font-size: 13px; color: var(--ink); margin-bottom: 10px;">兼容发送端 &rarr; Android 接收端（DCIM/Live2Motion）&rarr; Google 相册 / 本地相册</p>
+      <p data-lang="en">Download the latest Android receiver APK (<code>v0.3.1</code>, ~9.6 MB). Every received file is written via Android MediaStore into <code>DCIM/Live2Motion</code> and indexed automatically so Pixel and Android gallery apps — including Google Photos backup (<strong>Storage saver</strong> or <strong>Original quality</strong>) — pick it up with original capture timestamps preserved.</p>
+      <p data-lang="zh">下载最新版 Android 接收端 APK（<code>v0.3.1</code>，约 9.6 MB）。接收的文件通过 Android MediaStore 原子写入 <code>DCIM/Live2Motion</code> 并自动触发媒体库索引，Pixel 与其他 Android 相册（以及 Google 相册的<strong>节省存储空间</strong>或<strong>原画质</strong>备份设置）均可直接识别并保留原始拍摄时间。</p>
       <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;">
         <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-apk-support/releases/download/receiver-v0.3.1/Live2MotionReceiver-v0.3.1.apk" rel="noopener">
           <span data-lang="en">Download Android Receiver APK (v0.3.1)</span>
           <span data-lang="zh">下载 Android 接收端 APK（v0.3.1）</span>
         </a>
-        <a class="btn btn-secondary" href="guide.html#receiver-download" data-internal>
-          <span data-lang="en">Install Guide &amp; SHA-256</span>
-          <span data-lang="zh">安装说明与校验值</span>
+        <a class="btn btn-secondary" href="guide.html#pixel-google-photos" data-internal>
+          <span data-lang="en">Pixel &amp; Google Photos Guide</span>
+          <span data-lang="zh">Pixel 与 Google 相册使用指南</span>
         </a>
       </div>
     </div>
@@ -99,6 +109,13 @@
 
     <div class="grid">
       <article class="panel">
+        <h2 data-lang="en">Standard Motion Photo Format</h2>
+        <h2 data-lang="zh">标准动态照片格式</h2>
+        <p data-lang="en">Transfers single-file <code>*.MP.jpg</code> Motion Photos byte-for-byte with zero re-encoding — keeping <code>Ultra HDR</code>, <code>Display P3</code>, <code>ISO 21496-1</code> metadata, and original capture timestamps intact instead of splitting Live Photos into separate <code>JPG + MOV</code> files.</p>
+        <p data-lang="zh">无需重编码，按原字节直传单文件 <code>*.MP.jpg</code> 动态照片 — 完整保留 <code>Ultra HDR</code>、<code>Display P3</code>、<code>ISO 21496-1</code> 元数据与原始拍摄时间，避免实况照片裂成独立的 <code>JPG + MOV</code> 文件。</p>
+      </article>
+
+      <article class="panel">
         <h2 data-lang="en">Bonjour &amp; LAN HTTP</h2>
         <h2 data-lang="zh">局域网自动发现与 HTTP</h2>
         <p data-lang="en">Advertises <code>_live2motion._tcp.</code> over local Wi-Fi and accepts streaming uploads on port <code>8787</code> via the documented <code>/health</code> and <code>/upload</code> endpoints.</p>
@@ -108,15 +125,8 @@
       <article class="panel">
         <h2 data-lang="en">SHA-256 Verification &amp; Dedup</h2>
         <h2 data-lang="zh">SHA-256 校验与去重</h2>
-        <p data-lang="en">Verifies every received file digest against <code>X-SHA256</code>, skips duplicate payloads cleanly, and pauses automatically if free storage drops below the configured threshold (<code>507</code>).</p>
-        <p data-lang="zh">对每个接收文件核验 <code>X-SHA256</code> 摘要，自动跳过重复文件，并在剩余空间低于阈值时返回 <code>507</code> 触发安全暂停。</p>
-      </article>
-
-      <article class="panel">
-        <h2 data-lang="en">Minimal Android Permissions</h2>
-        <h2 data-lang="zh">极简系统权限</h2>
-        <p data-lang="en">Writes directly via Android MediaStore into <code>DCIM/Live2Motion</code>. Requests no broad storage (<code>READ/MANAGE_EXTERNAL_STORAGE</code>), accessibility, overlay, or installer permissions.</p>
-        <p data-lang="zh">通过 Android 原生 MediaStore 写入 <code>DCIM/Live2Motion</code>，不申请全盘存储、无障碍、悬浮窗或安装其他应用等高危权限。</p>
+        <p data-lang="en">No PC or Mac required: verifies every digest against <code>X-SHA256</code>, skips duplicates via incremental deduplication, preserves compound suffixes on filename collision (<code>IMG_1234_1.MP.jpg</code>), and pauses cleanly on low storage (<code>HTTP 507</code>) for smaller devices such as 64 GB phones.</p>
+        <p data-lang="zh">免电脑直传：逐项核验 <code>X-SHA256</code> 摘要实现增量去重，重名时保留复合后缀（<code>IMG_1234_1.MP.jpg</code>），并在 64 GB 等小容量设备剩余空间低于阈值时返回 <code>HTTP 507</code> 安全暂停。</p>
       </article>
 
       <article class="panel">
@@ -124,6 +134,20 @@
         <h2 data-lang="zh">默认 6 位配对码</h2>
         <p data-lang="en">Generates a random 6-digit pairing code on first launch and enforces <code>X-Auth-Token</code> by default (returns <code>HTTP 401</code> on mismatch, with no lockout). Enter the code shown on the receiver in your sender app.</p>
         <p data-lang="zh">首次启动自动生成 6 位数字配对码并默认校验 <code>X-Auth-Token</code>（不匹配返回 <code>HTTP 401</code>，无错误次数锁定）。在发送端填入接收端界面显示的访问码即可连接。</p>
+      </article>
+
+      <article class="panel">
+        <h2 data-lang="en">Favorites Metadata (_L2MFAV)</h2>
+        <h2 data-lang="zh">收藏元数据与 _L2MFAV 辅助</h2>
+        <p data-lang="en">Passes <code>X-Is-Favorite</code> into Android <code>MediaStore</code> and preserves optional <code>_L2MFAV</code> filename markers so you can search <code>"L2MFAV"</code> in Google Photos to batch-favorite matching items.</p>
+        <p data-lang="zh">将 <code>X-Is-Favorite</code> 写入 Android <code>MediaStore</code>，并完整保留可选的 <code>_L2MFAV</code> 文件名标记，方便在 Google 相册中搜索 <code>"L2MFAV"</code> 批量补标收藏。</p>
+      </article>
+
+      <article class="panel">
+        <h2 data-lang="en">Minimal Android Permissions</h2>
+        <h2 data-lang="zh">极简系统权限</h2>
+        <p data-lang="en">Writes directly via Android MediaStore into <code>DCIM/Live2Motion</code>. Requests no broad storage (<code>READ/MANAGE_EXTERNAL_STORAGE</code>), accessibility, overlay, or installer permissions.</p>
+        <p data-lang="zh">通过 Android 原生 MediaStore 写入 <code>DCIM/Live2Motion</code>，不申请全盘存储、无障碍、悬浮窗或安装其他应用等高危权限。</p>
       </article>
     </div>
 
@@ -135,10 +159,10 @@
     <div class="grid">
       <a class="panel card-link" href="guide.html" data-internal>
         <div>
-          <h2 data-lang="en">Setup &amp; HTTP Protocol</h2>
-          <h2 data-lang="zh">安装说明与 HTTP 协议</h2>
-          <p data-lang="en">APK installation steps, SHA-256 verification, LAN pairing, and the <code>/health</code> and <code>/upload</code> protocol reference.</p>
-          <p data-lang="zh">APK 安装步骤、SHA-256 校验、局域网配对说明以及 <code>/health</code> 与 <code>/upload</code> 协议规范。</p>
+          <h2 data-lang="en">Setup, Pixel / Google Photos &amp; Protocol</h2>
+          <h2 data-lang="zh">安装、Pixel / Google 相册与协议指南</h2>
+          <p data-lang="en">APK installation, SHA-256 verification, step-by-step Google Photos Motion Photo &amp; backup checks, and the <code>/health</code> &amp; <code>/upload</code> protocol reference.</p>
+          <p data-lang="zh">APK 安装、SHA-256 校验、Google 相册动态照片播放与备份检查步骤，以及 <code>/health</code> 与 <code>/upload</code> 协议规范。</p>
         </div>
         <span class="cta">
           <span data-lang="en">Read guide &rarr;</span>
@@ -150,8 +174,8 @@
         <div>
           <h2 data-lang="en">Support &amp; FAQ</h2>
           <h2 data-lang="zh">支持与常见问题</h2>
-          <p data-lang="en">Troubleshooting Play Protect prompts, LAN discovery, HTTP 401 access codes, and reporting issues on GitHub.</p>
-          <p data-lang="zh">解答 Play 保护机制提示、局域网搜索不到设备、HTTP 401 访问码错误与 GitHub 反馈渠道。</p>
+          <p data-lang="en">Answers on Play Protect prompts, Motion Photo playback in Google Photos, backup timestamps, HTTP 401 pairing codes, and GitHub Issues.</p>
+          <p data-lang="zh">解答 Play 保护机制提示、Google 相册动态照片播放、备份时间校验、HTTP 401 配对码与问题反馈。</p>
         </div>
         <span class="cta">
           <span data-lang="en">Get help &rarr;</span>
@@ -170,8 +194,10 @@
         <a href="https://github.com/cqkking/live2motion-apk-support/issues" rel="noopener"><span data-lang="en">GitHub Issues</span><span data-lang="zh">问题反馈</span></a>
       </div>
     </div>
-    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.</p>
-    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">兼容 Live2Motion 局域网传输协议的独立第三方接收端，与 iOS 应用分开维护。</p>
+    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google Photos, Pixel, and Android are trademarks of Google LLC.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google 相册、Pixel 与 Android 均为 Google LLC 的商标。</p>
+    <p data-lang="en" style="max-width: 960px; margin: 6px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 6px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">兼容 Live2Motion 局域网传输协议的独立第三方接收端，与 iOS 应用分开维护。</p>
   </footer>
 </body>
 </html>
