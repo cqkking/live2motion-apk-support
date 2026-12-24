@@ -4,7 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Android Receiver for Live2Motion — Motion Photos for Pixel &amp; Google Photos</title>
-  <meta name="description" content="Independent companion Android receiver compatible with the Live2Motion LAN transfer protocol. Receive standard *.MP.jpg Motion Photos into DCIM on Pixel and Android devices for smooth Google Photos viewing and backup.">
+  <meta name="description" content="Independent companion Android receiver compatible with the Live2Motion LAN transfer protocol. No PC or Mac required: receive byte-for-byte *.MP.jpg Motion Photos (Ultra HDR, Display P3, ISO 21496-1) into DCIM on Pixel and Android devices with SHA-256 deduplication.">
+  <link rel="canonical" href="https://cqkking.github.io/live2motion-apk-support/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Android Receiver for Live2Motion — Motion Photos for Pixel &amp; Google Photos">
+  <meta property="og:description" content="No PC or Mac required. Receive standard *.MP.jpg Motion Photos byte-for-byte (Ultra HDR, Display P3, ISO 21496-1) into DCIM on Pixel and Android devices over local Wi-Fi.">
+  <meta property="og:url" content="https://cqkking.github.io/live2motion-apk-support/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Android Receiver for Live2Motion — Motion Photos for Pixel &amp; Google Photos">
+  <meta name="twitter:description" content="No PC or Mac required. Receive standard *.MP.jpg Motion Photos byte-for-byte into DCIM on Pixel and Android devices over local Wi-Fi.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/lang.js"></script>
 </head>
@@ -103,8 +111,8 @@
       <article class="panel">
         <h2 data-lang="en">Standard Motion Photo Format</h2>
         <h2 data-lang="zh">标准动态照片格式</h2>
-        <p data-lang="en">Preserves single-file <code>*.MP.jpg</code> Motion Photos (JPEG + embedded MP4 + Container:Directory XMP metadata), compound filenames, and original capture timestamps for Pixel, Google Photos, and Android galleries.</p>
-        <p data-lang="zh">完整保留单文件 <code>*.MP.jpg</code> 动态照片结构（JPEG + 内嵌 MP4 + Container:Directory XMP 元数据）、复合后缀文件名与原始拍摄时间，兼容 Pixel、Google 相册及主流 Android 相册。</p>
+        <p data-lang="en">Transfers single-file <code>*.MP.jpg</code> Motion Photos byte-for-byte with zero re-encoding — keeping <code>Ultra HDR</code>, <code>Display P3</code>, <code>ISO 21496-1</code> metadata, and original capture timestamps intact instead of splitting Live Photos into separate <code>JPG + MOV</code> files.</p>
+        <p data-lang="zh">无需重编码，按原字节直传单文件 <code>*.MP.jpg</code> 动态照片 — 完整保留 <code>Ultra HDR</code>、<code>Display P3</code>、<code>ISO 21496-1</code> 元数据与原始拍摄时间，避免实况照片裂成独立的 <code>JPG + MOV</code> 文件。</p>
       </article>
 
       <article class="panel">
@@ -117,8 +125,8 @@
       <article class="panel">
         <h2 data-lang="en">SHA-256 Verification &amp; Dedup</h2>
         <h2 data-lang="zh">SHA-256 校验与去重</h2>
-        <p data-lang="en">Verifies every received file digest against <code>X-SHA256</code>, skips duplicate payloads cleanly, and pauses automatically if free storage drops below the configured threshold (<code>507</code>).</p>
-        <p data-lang="zh">对每个接收文件核验 <code>X-SHA256</code> 摘要，自动跳过重复文件，并在剩余空间低于阈值时返回 <code>507</code> 触发安全暂停。</p>
+        <p data-lang="en">No PC or Mac required: verifies every digest against <code>X-SHA256</code>, skips duplicates via incremental deduplication, preserves compound suffixes on filename collision (<code>IMG_1234_1.MP.jpg</code>), and pauses cleanly on low storage (<code>HTTP 507</code>) for smaller devices such as 64 GB phones.</p>
+        <p data-lang="zh">免电脑直传：逐项核验 <code>X-SHA256</code> 摘要实现增量去重，重名时保留复合后缀（<code>IMG_1234_1.MP.jpg</code>），并在 64 GB 等小容量设备剩余空间低于阈值时返回 <code>HTTP 507</code> 安全暂停。</p>
       </article>
 
       <article class="panel">
