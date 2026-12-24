@@ -81,9 +81,9 @@
       <p data-lang="en">Download the latest release of the independent Android receiver APK and verify its SHA-256 checksum before installing.</p>
       <p data-lang="zh">下载最新版本的独立 Android 接收端 APK，建议安装前核对 SHA-256 校验值。</p>
       <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;">
-        <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-support/releases/download/receiver-v0.2.0/Live2MotionReceiver-v0.2.0.apk" rel="noopener">
-          <span data-lang="en">Download Android Receiver APK (v0.2.0)</span>
-          <span data-lang="zh">下载 Android 接收端 APK（v0.2.0）</span>
+        <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-support/releases/download/receiver-v0.3.0/Live2MotionReceiver-v0.3.0.apk" rel="noopener">
+          <span data-lang="en">Download Android Receiver APK (v0.3.0)</span>
+          <span data-lang="zh">下载 Android 接收端 APK（v0.3.0）</span>
         </a>
         <a class="btn btn-secondary" href="guide.html#receiver-download" data-internal>
           <span data-lang="en">Install Guide &amp; SHA-256</span>
@@ -120,10 +120,10 @@
       </article>
 
       <article class="panel">
-        <h2 data-lang="en">Optional Access Code</h2>
-        <h2 data-lang="zh">可选访问口令</h2>
-        <p data-lang="en">Supports optional shared token verification via the <code>X-Auth-Token</code> header. When enabled on the receiver, enter the receiver's access code in your sender app.</p>
-        <p data-lang="zh">支持通过 <code>X-Auth-Token</code> 请求头校验可选访问口令。接收端开启口令后，在发送端填入接收端显示的访问码即可连接。</p>
+        <h2 data-lang="en">Default 6-Digit Pairing Code</h2>
+        <h2 data-lang="zh">默认 6 位配对码</h2>
+        <p data-lang="en">Generates a random 6-digit pairing code on first launch and enforces <code>X-Auth-Token</code> by default (returns <code>HTTP 401</code> on mismatch, with no lockout). Enter the code shown on the receiver in your sender app.</p>
+        <p data-lang="zh">首次启动自动生成 6 位数字配对码并默认校验 <code>X-Auth-Token</code>（不匹配返回 <code>HTTP 401</code>，无错误次数锁定）。在发送端填入接收端界面显示的访问码即可连接。</p>
       </article>
     </div>
 

@@ -52,22 +52,23 @@
       <p data-lang="zh">在 Android 设备（Android 10–13 / API 29–33）上安装本独立接收端应用，即可通过局域网 Wi-Fi 接收文件并写入 <code>DCIM/Live2Motion</code> 目录。安装包使用永久固定证书（v1 + v2 + v3 签名），后续版本可无缝覆盖升级，不丢失本地记录。</p>
 
       <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0;">
-        <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-support/releases/download/receiver-v0.2.0/Live2MotionReceiver-v0.2.0.apk" rel="noopener">
-          <span data-lang="en">Download Live2MotionReceiver-v0.2.0.apk</span>
-          <span data-lang="zh">下载 Live2MotionReceiver-v0.2.0.apk</span>
+        <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-support/releases/download/receiver-v0.3.0/Live2MotionReceiver-v0.3.0.apk" rel="noopener">
+          <span data-lang="en">Download Live2MotionReceiver-v0.3.0.apk</span>
+          <span data-lang="zh">下载 Live2MotionReceiver-v0.3.0.apk</span>
         </a>
-        <a class="btn btn-secondary" href="https://github.com/cqkking/live2motion-support/releases/tag/receiver-v0.2.0" rel="noopener">
+        <a class="btn btn-secondary" href="https://github.com/cqkking/live2motion-support/releases/tag/receiver-v0.3.0" rel="noopener">
           <span data-lang="en">GitHub Release &amp; Checksums</span>
           <span data-lang="zh">GitHub Release 与校验文件</span>
         </a>
       </div>
 
-      <pre><code>APK SHA-256:  f6cedd16c28e2378ec156ce12f0f04bd2155dc3649318b22ae0db2ad3629e99e
+      <pre><code>File Size:    10,012,515 bytes (~9.6 MB)
+APK SHA-256:  4d0edec99990a47a421ab3a36337f8c435f6a4c4fdaf34c5e055eb9664114cce
 Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:DD:7A:D2:91:45:4C:60:19:24:EE</code></pre>
 
       <ol>
-        <li data-lang="en">Download <code>Live2MotionReceiver-v0.2.0.apk</code> on your Android device and tap it to install. Allow your browser or Files app to install unknown apps if prompted.</li>
-        <li data-lang="zh">在 Android 设备上下载 <code>Live2MotionReceiver-v0.2.0.apk</code> 并点击安装；如系统提示，允许浏览器或文件管理器「安装未知应用」。</li>
+        <li data-lang="en">Download <code>Live2MotionReceiver-v0.3.0.apk</code> on your Android device and tap it to install. Allow your browser or Files app to install unknown apps if prompted.</li>
+        <li data-lang="zh">在 Android 设备上下载 <code>Live2MotionReceiver-v0.3.0.apk</code> 并点击安装；如系统提示，允许浏览器或文件管理器「安装未知应用」。</li>
         <li data-lang="en">If Play Protect displays a standard prompt for an independent app outside the Play Store, tap <strong>Scan app</strong> (recommended) or <strong>More details &rarr; Install anyway</strong>.</li>
         <li data-lang="zh">如 Play 保护机制弹出未上架应用的常规提示，点击<strong>扫描应用</strong>（推荐）或<strong>更多详情 &rarr; 仍然安装</strong>即可完成安装。</li>
         <li data-lang="en">Open the receiver app, tap to start the local service, and keep both devices on the same Wi-Fi network.</li>
@@ -88,8 +89,8 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
         <li data-lang="zh">确保 Android 接收端与发送设备连接同一受信任的局域网 Wi-Fi（请勿使用开启客户端隔离的访客网络）。</li>
         <li data-lang="en">In your sender app, pick the receiver discovered via Bonjour (<code>_live2motion._tcp.</code>), or enter the IP address and port <code>8787</code> shown in the receiver app.</li>
         <li data-lang="zh">在发送端选择通过 Bonjour（<code>_live2motion._tcp.</code>）自动发现的接收端，或手动填写接收端界面显示的 IP 地址与端口 <code>8787</code>。</li>
-        <li data-lang="en">If an access code is enabled on the receiver, enter that exact access code in the sender app before testing the connection. An HTTP <code>401</code> response indicates a missing or mismatched code.</li>
-        <li data-lang="zh">如果接收端启用了访问口令，请在发送端填入接收端上显示的访问码后再测试连接。返回 HTTP <code>401</code> 表示口令缺失或不匹配。</li>
+        <li data-lang="en">By default, v0.3.0 generates a random 6-digit pairing code on first launch and enforces <code>X-Auth-Token</code> (with no lockout). Enter that exact 6-digit code in the sender app before testing the connection; a missing or mismatched code returns HTTP <code>401</code>.</li>
+        <li data-lang="zh">v0.3.0 默认在首次启动时生成 6 位数字配对码并强制校验 <code>X-Auth-Token</code>（无错误次数锁定）。请在发送端填入接收端界面显示的 6 位配对码后再测试连接；口令缺失或不匹配时会返回 HTTP <code>401</code>。</li>
       </ol>
     </section>
 

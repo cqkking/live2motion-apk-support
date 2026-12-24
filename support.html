@@ -78,8 +78,8 @@
         <span data-lang="zh">为什么测试连接或上传时提示 HTTP 401？</span>
       </summary>
       <div class="faq-body">
-        <p data-lang="en">The receiver rejected the <code>X-Auth-Token</code> header. Check the access code currently displayed on the Android receiver screen and enter it into your sender app.</p>
-        <p data-lang="zh">接收端拒绝了 <code>X-Auth-Token</code> 请求头。请查看 Android 接收端界面当前显示的访问码，并在发送端准确填写。</p>
+        <p data-lang="en">The receiver enforces <code>X-Auth-Token</code> by default using the 6-digit pairing code generated on first launch (with no lockout). Check the 6-digit code displayed on the Android receiver screen and enter it into your sender app.</p>
+        <p data-lang="zh">接收端默认使用首次启动生成的 6 位配对码校验 <code>X-Auth-Token</code>（无错误次数锁定）。请查看 Android 接收端界面当前显示的 6 位配对码，并在发送端准确填写。</p>
       </div>
     </details>
 
