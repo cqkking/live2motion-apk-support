@@ -8,9 +8,9 @@ Static documentation and download page for the **independent third-party Android
 
 | Purpose | URL |
 | :--- | :--- |
-| **Overview & Download** | https://cqkking.github.io/live2motion-support/ |
-| **Setup & HTTP Protocol** | https://cqkking.github.io/live2motion-support/guide |
-| **Support & FAQ** | https://cqkking.github.io/live2motion-support/support |
+| **Overview & Download** | https://cqkking.github.io/live2motion-apk-support/ |
+| **Setup & HTTP Protocol** | https://cqkking.github.io/live2motion-apk-support/guide |
+| **Support & FAQ** | https://cqkking.github.io/live2motion-apk-support/support |
 
 ## Design Guarantees
 
@@ -19,4 +19,4 @@ Static documentation and download page for the **independent third-party Android
 
 ## Feedback
 
-Please open an issue at [github.com/cqkking/live2motion-support/issues](https://github.com/cqkking/live2motion-support/issues).
+Please open an issue at [github.com/cqkking/live2motion-apk-support/issues](https://github.com/cqkking/live2motion-apk-support/issues).
