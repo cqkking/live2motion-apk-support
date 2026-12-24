@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Setup &amp; Protocol — Unofficial Android Receiver for Live2Motion</title>
-  <meta name="description" content="Installation steps, SHA-256 verification, LAN setup, and HTTP protocol reference for the unofficial Android receiver compatible with Live2Motion.">
+  <title>Setup &amp; Protocol — Android Receiver for Live2Motion</title>
+  <meta name="description" content="Installation steps, SHA-256 verification, LAN setup, and HTTP protocol reference for the Android companion receiver compatible with Live2Motion.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/lang.js"></script>
 </head>
@@ -18,8 +18,8 @@
           <circle cx="32" cy="32" r="16.5" stroke="#2563eb" stroke-width="3.5"/>
           <path d="M28.5 23.5L40.5 32L28.5 40.5V23.5Z" fill="#2563eb"/>
         </svg>
-        <span data-lang="en">Unofficial Android Receiver for Live2Motion</span>
-        <span data-lang="zh">Live2Motion 兼容的安卓接收端（非官方）</span>
+        <span data-lang="en">Android Receiver for Live2Motion</span>
+        <span data-lang="zh">Live2Motion Android 接收端</span>
       </a>
       <div class="nav-group">
         <nav class="nav-links" aria-label="Primary">
@@ -40,36 +40,36 @@
       <h1 data-lang="en">Setup &amp; Receiver HTTP Protocol</h1>
       <h1 data-lang="zh">安装说明与接收端 HTTP 协议</h1>
       <div class="page-meta">
-        <span data-lang="en">Unofficial Android Receiver for Live2Motion · Local Wi-Fi Transfer</span>
-        <span data-lang="zh">Live2Motion 兼容的安卓接收端（非官方）· 局域网 Wi-Fi 接收</span>
+        <span data-lang="en">Android Receiver for Live2Motion · Local Wi-Fi Transfer</span>
+        <span data-lang="zh">Live2Motion Android 接收端 · 局域网 Wi-Fi 接收</span>
       </div>
     </div>
 
     <section class="panel" id="receiver-download">
       <h2 data-lang="en">1. Download &amp; Install the Android Receiver APK</h2>
       <h2 data-lang="zh">1. 下载与安装 Android 接收端 APK</h2>
-      <p data-lang="en">Install this independent receiver app on an Android device (Android 10–13 / API 29–33) to receive media files over local Wi-Fi directly into <code>DCIM/Live2Motion</code>. Signed permanently with APK Signature Scheme v1 + v2 + v3 for seamless upgrades without losing local history.</p>
-      <p data-lang="zh">在 Android 设备（Android 10–13 / API 29–33）上安装本独立接收端应用，即可通过局域网 Wi-Fi 接收文件并写入 <code>DCIM/Live2Motion</code> 目录。安装包使用永久固定证书（v1 + v2 + v3 签名），后续版本可无缝覆盖升级，不丢失本地记录。</p>
+      <p data-lang="en">Install this companion app on an Android device (Android 10–13 / API 29–33) to receive media files over local Wi-Fi directly into <code>DCIM/Live2Motion</code>. Signed permanently with APK Signature Scheme v1 + v2 + v3 for seamless upgrades without losing local history.</p>
+      <p data-lang="zh">在 Android 设备（Android 10–13 / API 29–33）上安装本伴侣接收端应用，即可通过局域网 Wi-Fi 接收文件并写入 <code>DCIM/Live2Motion</code> 目录。安装包使用永久固定证书（v1 + v2 + v3 签名），后续版本可无缝覆盖升级，不丢失本地记录。</p>
 
       <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0;">
-        <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-apk-support/releases/download/receiver-v0.3.0/Live2MotionReceiver-v0.3.0.apk" rel="noopener">
-          <span data-lang="en">Download Live2MotionReceiver-v0.3.0.apk</span>
-          <span data-lang="zh">下载 Live2MotionReceiver-v0.3.0.apk</span>
+        <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-apk-support/releases/download/receiver-v0.3.1/Live2MotionReceiver-v0.3.1.apk" rel="noopener">
+          <span data-lang="en">Download Live2MotionReceiver-v0.3.1.apk</span>
+          <span data-lang="zh">下载 Live2MotionReceiver-v0.3.1.apk</span>
         </a>
-        <a class="btn btn-secondary" href="https://github.com/cqkking/live2motion-apk-support/releases/tag/receiver-v0.3.0" rel="noopener">
+        <a class="btn btn-secondary" href="https://github.com/cqkking/live2motion-apk-support/releases/tag/receiver-v0.3.1" rel="noopener">
           <span data-lang="en">GitHub Release &amp; Checksums</span>
           <span data-lang="zh">GitHub Release 与校验文件</span>
         </a>
       </div>
 
-      <pre><code>File Size:    10,012,515 bytes (~9.6 MB)
-APK SHA-256:  4d0edec99990a47a421ab3a36337f8c435f6a4c4fdaf34c5e055eb9664114cce
+      <pre><code>File Size:    10,016,611 bytes (~9.6 MB)
+APK SHA-256:  503fc562944d041fccd3dfd668b8bdcc858d9456fe19f765ca41494084db75c5
 Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:DD:7A:D2:91:45:4C:60:19:24:EE</code></pre>
 
       <ol>
-        <li data-lang="en">Download <code>Live2MotionReceiver-v0.3.0.apk</code> on your Android device and tap it to install. Allow your browser or Files app to install unknown apps if prompted.</li>
-        <li data-lang="zh">在 Android 设备上下载 <code>Live2MotionReceiver-v0.3.0.apk</code> 并点击安装；如系统提示，允许浏览器或文件管理器「安装未知应用」。</li>
-        <li data-lang="en">If Play Protect displays a standard prompt for an independent app outside the Play Store, tap <strong>Scan app</strong> (recommended) or <strong>More details &rarr; Install anyway</strong>.</li>
+        <li data-lang="en">Download <code>Live2MotionReceiver-v0.3.1.apk</code> on your Android device and tap it to install. Allow your browser or Files app to install unknown apps if prompted.</li>
+        <li data-lang="zh">在 Android 设备上下载 <code>Live2MotionReceiver-v0.3.1.apk</code> 并点击安装；如系统提示，允许浏览器或文件管理器「安装未知应用」。</li>
+        <li data-lang="en">If Play Protect displays a standard prompt for an app outside the Play Store, tap <strong>Scan app</strong> (recommended) or <strong>More details &rarr; Install anyway</strong>.</li>
         <li data-lang="zh">如 Play 保护机制弹出未上架应用的常规提示，点击<strong>扫描应用</strong>（推荐）或<strong>更多详情 &rarr; 仍然安装</strong>即可完成安装。</li>
         <li data-lang="en">Open the receiver app, tap to start the local service, and keep both devices on the same Wi-Fi network.</li>
         <li data-lang="zh">打开接收端应用并启动接收服务，确保发送端与接收端连接同一局域网 Wi-Fi。</li>
@@ -77,8 +77,6 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
 
       <div class="callout ok" data-lang="en"><strong>Minimal Permissions:</strong> The receiver uses Android MediaStore and requests <strong>no</strong> broad storage (<code>READ/MANAGE_EXTERNAL_STORAGE</code>), accessibility, overlay, or installer permissions.</div>
       <div class="callout ok" data-lang="zh"><strong>极简权限：</strong>接收端仅使用 Android 原生 MediaStore 写入，<strong>不申请</strong>全盘存储（<code>READ/MANAGE_EXTERNAL_STORAGE</code>）、无障碍、悬浮窗或安装其他应用等任何高危权限。</div>
-      <div class="callout" data-lang="en"><strong>Independent Notice:</strong> This site is not an official Live2Motion website. The Android Receiver APK above is an independent third-party receiver compatible with the Live2Motion transfer protocol.</div>
-      <div class="callout" data-lang="zh"><strong>独立声明：</strong>本网站并非 Live2Motion 官方网站。上方提供的 Android 接收端 APK 为兼容 Live2Motion 传输协议的独立第三方接收端。</div>
     </section>
 
     <section class="panel">
@@ -89,8 +87,8 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
         <li data-lang="zh">确保 Android 接收端与发送设备连接同一受信任的局域网 Wi-Fi（请勿使用开启客户端隔离的访客网络）。</li>
         <li data-lang="en">In your sender app, pick the receiver discovered via Bonjour (<code>_live2motion._tcp.</code>), or enter the IP address and port <code>8787</code> shown in the receiver app.</li>
         <li data-lang="zh">在发送端选择通过 Bonjour（<code>_live2motion._tcp.</code>）自动发现的接收端，或手动填写接收端界面显示的 IP 地址与端口 <code>8787</code>。</li>
-        <li data-lang="en">By default, v0.3.0 generates a random 6-digit pairing code on first launch and enforces <code>X-Auth-Token</code> (with no lockout). Enter that exact 6-digit code in the sender app before testing the connection; a missing or mismatched code returns HTTP <code>401</code>.</li>
-        <li data-lang="zh">v0.3.0 默认在首次启动时生成 6 位数字配对码并强制校验 <code>X-Auth-Token</code>（无错误次数锁定）。请在发送端填入接收端界面显示的 6 位配对码后再测试连接；口令缺失或不匹配时会返回 HTTP <code>401</code>。</li>
+        <li data-lang="en">By default, v0.3.1 generates a random 6-digit pairing code on first launch and enforces <code>X-Auth-Token</code> (with no lockout). Enter that exact 6-digit code in the sender app before testing the connection; a missing or mismatched code returns HTTP <code>401</code>.</li>
+        <li data-lang="zh">v0.3.1 默认在首次启动时生成 6 位数字配对码并强制校验 <code>X-Auth-Token</code>（无错误次数锁定）。请在发送端填入接收端界面显示的 6 位配对码后再测试连接；口令缺失或不匹配时会返回 HTTP <code>401</code>。</li>
       </ol>
     </section>
 
@@ -101,8 +99,8 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
       <p data-lang="zh">本接收端实现以下两个标准局域网 HTTP 接口（Bonjour 服务类型 <code>_live2motion._tcp.</code>）：</p>
 
       <h3>GET <code>/health</code></h3>
-      <p data-lang="en">Optional header: <code>X-Auth-Token</code>. Returns <code>200 OK</code> JSON:</p>
-      <p data-lang="zh">可选请求头：<code>X-Auth-Token</code>。返回 <code>200 OK</code> JSON：</p>
+      <p data-lang="en">Header: <code>X-Auth-Token</code>. Returns <code>200 OK</code> JSON:</p>
+      <p data-lang="zh">请求头：<code>X-Auth-Token</code>。返回 <code>200 OK</code> JSON：</p>
       <pre><code>{
   "status": "ok",
   "device": "LAN Receiver",
@@ -124,7 +122,7 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
         <li><code>Content-Length</code> — Exact byte length</li>
         <li><code>X-Capture-Timestamp</code> — Optional Unix epoch seconds (e.g. <code>1796010525.000</code>)</li>
         <li><code>X-Is-Favorite</code> — Optional <code>1</code> when the source item is favorited</li>
-        <li><code>X-Auth-Token</code> — Optional shared access code</li>
+        <li><code>X-Auth-Token</code> — Shared 6-digit pairing code</li>
       </ul>
       <p data-lang="en">Status codes: <code>200</code> accepted (JSON with <code>status</code>, <code>filename</code>, <code>size_bytes</code>, <code>sha256</code>, <code>free_gb</code>, <code>deduplicated</code>, <code>media_scanned</code>, <code>is_favorite</code>), <code>401</code> invalid access code, <code>507</code> insufficient storage (circuit breaker pause).</p>
       <p data-lang="zh">响应状态码：<code>200</code> 成功（返回含 <code>status</code>、<code>filename</code>、<code>size_bytes</code>、<code>sha256</code>、<code>free_gb</code>、<code>deduplicated</code>、<code>media_scanned</code>、<code>is_favorite</code> 的 JSON），<code>401</code> 口令错误，<code>507</code> 剩余空间不足（触发安全熔断暂停）。</p>
@@ -133,15 +131,15 @@ Cert SHA-256: 89:CE:6C:B3:37:57:3E:53:25:A5:CF:02:21:DD:86:7E:02:C6:5C:F7:30:8C:
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>&copy; 2026 <span data-lang="en">Unofficial Android Receiver for Live2Motion</span><span data-lang="zh">Live2Motion 兼容的安卓接收端（非官方）</span></span>
+      <span>&copy; 2026 <span data-lang="en">Android Receiver for Live2Motion</span><span data-lang="zh">Live2Motion Android 接收端</span></span>
       <div class="footer-links">
         <a href="index.html" data-internal><span data-lang="en">Overview</span><span data-lang="zh">概览</span></a>
         <a href="support.html" data-internal><span data-lang="en">Support</span><span data-lang="zh">支持与 FAQ</span></a>
         <a href="https://github.com/cqkking/live2motion-apk-support/issues" rel="noopener"><span data-lang="en">GitHub Issues</span><span data-lang="zh">问题反馈</span></a>
       </div>
     </div>
-    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;"><strong>Independent Notice:</strong> This site is not an official Live2Motion website. The Android Receiver APK linked on this site is an independent third-party receiver compatible with the Live2Motion transfer protocol.</p>
-    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;"><strong>独立声明：</strong>本网站并非 Live2Motion 官方网站。本站提供的 Android 接收端 APK 为兼容 Live2Motion 传输协议的独立第三方接收端。</p>
+    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.</p>
+    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">兼容 Live2Motion 局域网传输协议的独立第三方接收端，与 iOS 应用分开维护。</p>
   </footer>
 </body>
 </html>

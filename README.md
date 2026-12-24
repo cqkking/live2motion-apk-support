@@ -1,8 +1,6 @@
-# Unofficial Android Receiver for Live2Motion
+# Android Receiver for Live2Motion
 
-Static documentation and download page for the **independent third-party Android receiver** compatible with the Live2Motion LAN HTTP transfer protocol.
-
-> This site is **not** an official Live2Motion website.
+Static documentation and download site for the independent companion Android receiver compatible with the Live2Motion LAN HTTP transfer protocol.
 
 ## Live URLs (GitHub Pages)
 
@@ -20,3 +18,7 @@ Static documentation and download page for the **independent third-party Android
 ## Feedback
 
 Please open an issue at [github.com/cqkking/live2motion-apk-support/issues](https://github.com/cqkking/live2motion-apk-support/issues).
+
+---
+
+*Independent third-party companion receiver compatible with the Live2Motion LAN transfer protocol, maintained separately from the iOS app.*
