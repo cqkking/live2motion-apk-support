@@ -1,22 +1,21 @@
-# Live2Motion Support & Documentation
+# Unofficial Android Receiver for Live2Motion
 
-Official static support site, privacy policy, user guide, and FAQ for **Live2Motion** (iPhone & iPad).
+Static documentation and download page for the **independent third-party Android receiver** compatible with the Live2Motion LAN HTTP transfer protocol.
+
+> This site is **not** an official Live2Motion website.
 
 ## Live URLs (GitHub Pages)
 
 | Purpose | URL |
 | :--- | :--- |
-| **Marketing / Hub** | https://cqkking.github.io/live2motion-support/ |
-| **Privacy Policy** | https://cqkking.github.io/live2motion-support/privacy |
-| **User Guide & Protocol** | https://cqkking.github.io/live2motion-support/guide |
+| **Overview & Download** | https://cqkking.github.io/live2motion-support/ |
+| **Setup & HTTP Protocol** | https://cqkking.github.io/live2motion-support/guide |
 | **Support & FAQ** | https://cqkking.github.io/live2motion-support/support |
-| **Terms of Use (Apple EULA)** | https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ |
 
-## Design & Privacy Guarantees
+## Design Guarantees
 
 - Pure static HTML, CSS, and a minimal bilingual language toggle (`EN` / `中文`).
 - Zero cookies, zero `localStorage`, zero external CDNs/fonts, zero analytics or trackers.
-- Matches Live2Motion's **Data Not Collected** App Store privacy label.
 
 ## Feedback
 

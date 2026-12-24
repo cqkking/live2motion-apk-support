@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support &amp; FAQ — Live2Motion</title>
-  <meta name="description" content="Frequently asked questions, troubleshooting tips, subscription management, and support contact for Live2Motion.">
+  <title>Support &amp; FAQ — Unofficial Android Receiver for Live2Motion</title>
+  <meta name="description" content="Troubleshooting tips and FAQ for the unofficial Android receiver compatible with the Live2Motion LAN HTTP transfer protocol.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/lang.js"></script>
 </head>
@@ -18,14 +18,13 @@
           <circle cx="32" cy="32" r="16.5" stroke="#2563eb" stroke-width="3.5"/>
           <path d="M28.5 23.5L40.5 32L28.5 40.5V23.5Z" fill="#2563eb"/>
         </svg>
-        <span>Live2Motion</span>
+        <span data-lang="en">Unofficial Android Receiver for Live2Motion</span>
+        <span data-lang="zh">Live2Motion 兼容的安卓接收端（非官方）</span>
       </a>
       <div class="nav-group">
         <nav class="nav-links" aria-label="Primary">
           <a href="index.html" data-internal><span data-lang="en">Overview</span><span data-lang="zh">概览</span></a>
-          <a href="guide.html" data-internal><span data-lang="en">User Guide</span><span data-lang="zh">使用说明</span></a>
-          <a href="privacy.html" data-internal><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
-          <a href="terms.html" data-internal><span data-lang="en">Terms</span><span data-lang="zh">使用条款</span></a>
+          <a href="guide.html" data-internal><span data-lang="en">Setup &amp; Protocol</span><span data-lang="zh">安装与协议</span></a>
           <a href="support.html" aria-current="page" data-internal><span data-lang="en">Support</span><span data-lang="zh">支持与 FAQ</span></a>
         </nav>
         <div class="lang-switch" role="group" aria-label="Language">
@@ -41,8 +40,8 @@
       <h1 data-lang="en">Support &amp; FAQ</h1>
       <h1 data-lang="zh">支持与常见问题</h1>
       <div class="page-meta">
-        <span data-lang="en">Troubleshooting, Billing, and Contact</span>
-        <span data-lang="zh">常见问题解答、订阅管理与联系反馈</span>
+        <span data-lang="en">Unofficial Android Receiver Troubleshooting &amp; Contact</span>
+        <span data-lang="zh">非官方 Android 接收端排查与反馈</span>
       </div>
     </div>
 
@@ -53,95 +52,62 @@
 
     <details class="faq-item" open>
       <summary>
-        <span data-lang="en">How does the 50-item free quota work?</span>
-        <span data-lang="zh">50 项免费体验额度是如何计算的？</span>
+        <span data-lang="en">Is this the official Live2Motion website?</span>
+        <span data-lang="zh">这是 Live2Motion 的官方网站吗？</span>
       </summary>
       <div class="faq-body">
-        <p data-lang="en">You can convert or sync up to 50 items at full quality (Ultra HDR and 10-bit HLG included, with no resolution limits or watermarks). The quota is shared between <strong>LAN Sync</strong> and <strong>Local Convert</strong>. Connection tests, deduplicated uploads already on your receiver, and passthrough still photos in Local Convert do not consume quota.</p>
-        <p data-lang="zh">前 50 项支持完整画质体验（含 Ultra HDR 与 10-bit HLG，不降分辨率、无水印），<strong>局域网同步</strong>与<strong>本地转换</strong>共用此额度。测试连接、接收端 SHA-256 已去重的文件以及本地转换中未重编码的直传静态照片均不扣减额度。</p>
+        <p data-lang="en">No. This site is not an official Live2Motion website. The Android Receiver APK distributed here is an independent third-party receiver compatible with the Live2Motion LAN HTTP transfer protocol.</p>
+        <p data-lang="zh">不是。本网站并非 Live2Motion 官方网站。本站分发的 Android 接收端 APK 为兼容 Live2Motion 局域网 HTTP 传输协议的独立第三方接收端。</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>
-        <span data-lang="en">How does Live2Motion work with Pixel / Android devices and Google Photos?</span>
-        <span data-lang="zh">Live2Motion 如何与 Pixel / Android 设备及 Google 相册配合使用？</span>
+        <span data-lang="en">Play Protect shows a prompt when installing the receiver APK. Is it safe?</span>
+        <span data-lang="zh">安装接收端 APK 时 Play 保护机制弹出提示，是否安全？</span>
       </summary>
       <div class="faq-body">
-        <p data-lang="en">Live2Motion outputs standard single-file <code>*.MP.jpg</code> Motion Photos, Ultra HDR stills, and 10-bit HLG videos compatible with Google Photos, Pixel, and Android galleries. When synced over local Wi-Fi, files are placed in your receiver device's <code>DCIM</code> directory and indexed automatically so your existing Google Photos backup settings (<strong>Storage saver</strong> or <strong>Original quality</strong>) pick them up seamlessly. Live2Motion does not connect to Google accounts or servers directly.</p>
-        <p data-lang="zh">Live2Motion 输出的标准单文件 <code>*.MP.jpg</code> 动态照片、Ultra HDR 静态照片与 10-bit HLG 视频兼容 Google 相册、Pixel 与主流 Android 相册。通过局域网 Wi-Fi 同步时，文件会写入接收设备的 <code>DCIM</code> 目录并自动触发媒体库索引，由设备现有的 Google 相册备份设置（<strong>节省存储空间</strong>或<strong>原画质</strong>）无缝接管。Live2Motion 本身不直接连接 Google 账号或服务器。</p>
+        <p data-lang="en">Because the APK is distributed directly via GitHub Releases rather than the Play Store, Play Protect may show a standard prompt for new independent signing certificates. It is permanently signed with v1 + v2 + v3 schemes (Cert SHA-256: <code>89:CE:6C:B3:...19:24:EE</code>) and requests zero dangerous permissions (no broad storage, accessibility, or overlay access). Tap <strong>Scan app</strong> or <strong>More details &rarr; Install anyway</strong>, and verify the APK SHA-256 on the <a href="guide.html#receiver-download" data-internal>Setup &amp; Protocol</a> page.</p>
+        <p data-lang="zh">由于接收端 APK 通过 GitHub Releases 独立分发而非上架 Play 商店，Play 保护机制对新证书的侧载应用会弹出常规提示。本安装包采用永久固定证书（v1+v2+v3 签名，指纹 <code>89:CE:6C:B3:...19:24:EE</code>），且不申请全盘存储、无障碍或悬浮窗等高危权限。点击<strong>扫描应用</strong>或<strong>更多详情 &rarr; 仍然安装</strong>即可完成安装，也可前往<a href="guide.html#receiver-download" data-internal>安装与协议</a>核对完整 SHA-256。</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>
-        <span data-lang="en">Google Play Protect shows a warning when installing the receiver APK on Pixel. Is it safe?</span>
-        <span data-lang="zh">在 Pixel 上安装接收端 APK 时 Google Play 保护机制弹出提示，是否安全？</span>
+        <span data-lang="en">Why am I getting HTTP 401 when testing connection or uploading?</span>
+        <span data-lang="zh">为什么测试连接或上传时提示 HTTP 401？</span>
       </summary>
       <div class="faq-body">
-        <p data-lang="en">Yes. Because the companion receiver APK is distributed directly via GitHub Releases rather than the Play Store, Play Protect may show a standard prompt for new independent signing certificates. It is permanently signed with v1 + v2 + v3 schemes (Cert SHA-256: <code>89:CE:6C:B3:...19:24:EE</code>) and requests <strong>zero</strong> dangerous permissions (no broad storage, accessibility, or overlay access). Tap <strong>Scan app</strong> or <strong>More details &rarr; Install anyway</strong> to complete installation, and verify the APK SHA-256 on the <a href="guide.html#receiver-download" data-internal>User Guide</a> page if desired.</p>
-        <p data-lang="zh">是安全的。由于接收端 APK 通过 GitHub Releases 独立分发而非上架 Play 商店，Play 保护机制对新证书的侧载应用会弹出常规提示。本安装包采用永久固定证书（v1+v2+v3 签名，指纹 <code>89:CE:6C:B3:...19:24:EE</code>），且<strong>不申请</strong>全盘存储、无障碍或悬浮窗等任何高危权限。点击<strong>扫描应用</strong>或<strong>更多详情 &rarr; 仍然安装</strong>即可完成安装，也可前往<a href="guide.html#receiver-download" data-internal>使用说明</a>核对完整 SHA-256。</p>
+        <p data-lang="en">The receiver rejected the <code>X-Auth-Token</code> header. Check the access code currently displayed on the Android receiver screen and enter it into your sender app.</p>
+        <p data-lang="zh">接收端拒绝了 <code>X-Auth-Token</code> 请求头。请查看 Android 接收端界面当前显示的访问码，并在发送端准确填写。</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>
-        <span data-lang="en">How do I restore purchases or manage my subscription?</span>
-        <span data-lang="zh">如何恢复购买或管理年度订阅？</span>
-      </summary>
-      <div class="faq-body">
-        <p data-lang="en">Live2Motion offers both a one-time <strong>Lifetime Unlock</strong> and an optional auto-renewing <strong>Annual Plan</strong>. To restore a previous purchase on a new device, tap <strong>Restore Purchases</strong> on the upgrade screen or inside <strong>Settings &rarr; Free Quota</strong>. Annual subscribers can manage or cancel anytime via <strong>Settings &rarr; Manage Subscription</strong> or in iOS <strong>Settings &rarr; Apple Account &rarr; Subscriptions</strong>.</p>
-        <p data-lang="zh">Live2Motion 提供<strong>终身买断</strong>与可选的<strong>按年订阅</strong>。更换设备后可在升级弹窗或<strong>设置 &rarr; 免费额度</strong>中点击<strong>恢复购买</strong>。按年订阅用户可随时在<strong>设置 &rarr; 管理订阅</strong>或系统<strong>设置 &rarr; Apple 账户 &rarr; 订阅</strong>中管理或取消续费。</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>
-        <span data-lang="en">Why do I only see recent photos instead of my entire library?</span>
-        <span data-lang="zh">为什么首次扫描只显示最近的照片，而不是全部相册？</span>
-      </summary>
-      <div class="faq-body">
-        <p data-lang="en">By default, Live2Motion enables a date filter set to the <strong>last 30 days</strong> and excludes screenshots so your first sync stays fast and safe. Check the <strong>Filter</strong> bar on the Sync tab and tap it to turn off <strong>On or After Start Date</strong> (or pick an earlier date) in Settings. When you switch back to Sync, the library rescans automatically.</p>
-        <p data-lang="zh">为避免首次误传大量历史照片，应用默认开启<strong>近 30 天起</strong>并<strong>排除截屏</strong>。你可以在「同步」页点击<strong>当前筛选</strong>摘要栏进入设置，关闭<strong>从起始日期起同步</strong>或调早起始日期；返回同步页会自动重新扫描。</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>
-        <span data-lang="en">A vertical Motion Photo video plays rotated sideways in my viewer. How do I fix it?</span>
-        <span data-lang="zh">竖拍动态照片的视频在某些播放器里横着显示怎么办？</span>
-      </summary>
-      <div class="faq-body">
-        <p data-lang="en">Open <strong>Settings &rarr; Media Conversion &rarr; Motion Photo Video Codec</strong> and switch from <code>HEVC (Recommended · Faster)</code> to <code>H.264 (Compatibility · Fixes Rotation)</code>. H.264 mode physically rotates the video track upright for maximum compatibility with older viewers.</p>
-        <p data-lang="zh">前往<strong>设置 &rarr; 媒体转换 &rarr; 动态照片视频编码</strong>，将默认的 <code>HEVC（推荐 · 无损更快）</code> 切换为 <code>H.264（兼容模式 · 修复旋转）</code>。H.264 模式会将视频画面物理转正，兼容各类旧版播放器。</p>
-      </div>
-    </details>
-
-    <details class="faq-item">
-      <summary>
-        <span data-lang="en">My local Wi-Fi receiver is not showing up automatically.</span>
-        <span data-lang="zh">局域网内搜索不到 Wi-Fi 接收端怎么办？</span>
+        <span data-lang="en">The Android receiver is not showing up automatically over Wi-Fi.</span>
+        <span data-lang="zh">局域网内搜索不到 Android 接收端怎么办？</span>
       </summary>
       <div class="faq-body">
         <ul>
           <li data-lang="en">Confirm both devices are connected to the same Wi-Fi network (not a guest network with client isolation).</li>
           <li data-lang="zh">确认两台设备连接同一 Wi-Fi（且路由器未开启 AP 隔离 / 访客网络隔离）。</li>
-          <li data-lang="en">Check iOS <strong>Settings &rarr; Privacy &amp; Security &rarr; Local Network</strong> and make sure Live2Motion is enabled.</li>
-          <li data-lang="zh">检查系统<strong>设置 &rarr; 隐私与安全性 &rarr; 本地网络</strong>，确保已允许 Live2Motion。</li>
-          <li data-lang="en">You can always enter the receiver's IP address and port (default <code>8787</code>) manually in Settings and tap <strong>Test Connection</strong>.</li>
-          <li data-lang="zh">也可以直接在设置中手动填写接收端 IP 和端口（默认 <code>8787</code>），点击<strong>测试连接</strong>验证。</li>
+          <li data-lang="en">Confirm local network permission is enabled in the sender app's OS settings.</li>
+          <li data-lang="zh">确认发送端已在系统设置中开启本地网络权限。</li>
+          <li data-lang="en">You can always enter the receiver's IP address and port (default <code>8787</code>) manually and test the connection.</li>
+          <li data-lang="zh">也可以手动填写接收端 IP 和端口（默认 <code>8787</code>）后点击测试连接。</li>
         </ul>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>
-        <span data-lang="en">What if I enabled Limited Photo Library Access?</span>
-        <span data-lang="zh">如果选择了「受限访问」相册权限会怎样？</span>
+        <span data-lang="en">Where are received files saved on Android?</span>
+        <span data-lang="zh">接收到的文件保存在 Android 设备的哪里？</span>
       </summary>
       <div class="faq-body">
-        <p data-lang="en">Live2Motion will only see the items you explicitly selected. Tap <strong>Select More</strong> on the Sync tab banner anytime to grant additional items, or switch to Full Access in iOS Settings.</p>
-        <p data-lang="zh">应用仅能扫描你授权的那部分照片。你可随时点击同步页提示栏中的<strong>选择更多</strong>补充素材，或前往系统设置切换为完全访问权限。</p>
+        <p data-lang="en">Files are saved through Android MediaStore into <code>DCIM/Live2Motion</code> and indexed automatically so standard gallery apps can see them right away.</p>
+        <p data-lang="zh">文件会通过 Android MediaStore 写入 <code>DCIM/Live2Motion</code> 目录并自动触发媒体库索引，方便本地相册即时浏览。</p>
       </div>
     </details>
 
@@ -151,18 +117,18 @@
     </div>
 
     <div class="panel">
-      <h2 data-lang="en">Need More Help?</h2>
-      <h2 data-lang="zh">需要更多帮助？</h2>
-      <p data-lang="en">Please submit questions, feature requests, or bug reports on GitHub Issues. Include your iOS/iPadOS version, Live2Motion version (shown in Settings), and any error text shown in the Activity Log.</p>
-      <p data-lang="zh">请通过 GitHub Issues 提交问题、功能建议或 Bug 反馈。建议附上 iOS/iPadOS 系统版本、Live2Motion 版本号（可在「设置」底部查看）以及运行日志中的相关报错信息。</p>
+      <h2 data-lang="en">Report an Issue</h2>
+      <h2 data-lang="zh">提交问题反馈</h2>
+      <p data-lang="en">For bugs or questions about the Android receiver APK or this documentation site, please open an issue on GitHub Issues with your Android version, receiver APK version, and error details.</p>
+      <p data-lang="zh">如遇 Android 接收端 APK 或本站文档问题，请通过 GitHub Issues 反馈，并附上 Android 系统版本、接收端版本号与相关报错信息。</p>
       <p style="margin-top: 14px;">
         <a class="btn btn-primary" href="https://github.com/cqkking/live2motion-support/issues" rel="noopener">
           <span data-lang="en">Open GitHub Issue</span>
           <span data-lang="zh">前往提交 Issue</span>
         </a>
         <a class="btn btn-secondary" href="guide.html" data-internal style="margin-left: 8px;">
-          <span data-lang="en">Read User Guide</span>
-          <span data-lang="zh">查看使用说明</span>
+          <span data-lang="en">Setup &amp; Protocol</span>
+          <span data-lang="zh">安装与协议</span>
         </a>
       </p>
     </div>
@@ -170,16 +136,13 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>&copy; 2026 Live2Motion Support Community</span>
+      <span>&copy; 2026 <span data-lang="en">Unofficial Android Receiver for Live2Motion</span><span data-lang="zh">Live2Motion 兼容的安卓接收端（非官方）</span></span>
       <div class="footer-links">
         <a href="index.html" data-internal><span data-lang="en">Overview</span><span data-lang="zh">概览</span></a>
-        <a href="guide.html" data-internal><span data-lang="en">User Guide</span><span data-lang="zh">使用说明</span></a>
-        <a href="privacy.html" data-internal><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></a>
-        <a href="terms.html" data-internal><span data-lang="en">Terms of Use</span><span data-lang="zh">使用条款</span></a>
+        <a href="guide.html" data-internal><span data-lang="en">Setup &amp; Protocol</span><span data-lang="zh">安装与协议</span></a>
+        <a href="https://github.com/cqkking/live2motion-support/issues" rel="noopener"><span data-lang="en">GitHub Issues</span><span data-lang="zh">问题反馈</span></a>
       </div>
     </div>
-    <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google Photos, Pixel, and Android are trademarks of Google LLC. Live2Motion is an independent utility and is not affiliated with, sponsored by, or endorsed by Google LLC.</p>
-    <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;">Google 相册、Pixel 与 Android 均为 Google LLC 的商标。Live2Motion 为独立工具应用，与 Google LLC 无隶属、赞助或背书关系。</p>
     <p data-lang="en" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;"><strong>Independent Notice:</strong> This site is not an official Live2Motion website. The Android Receiver APK linked on this site is an independent third-party receiver compatible with the Live2Motion transfer protocol.</p>
     <p data-lang="zh" style="max-width: 960px; margin: 10px auto 0; font-size: 11.5px; color: var(--ink-tertiary); line-height: 1.5;"><strong>独立声明：</strong>本网站并非 Live2Motion 官方网站。本站提供的 Android 接收端 APK 为兼容 Live2Motion 传输协议的独立第三方接收端。</p>
   </footer>
